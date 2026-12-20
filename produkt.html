@@ -10,11 +10,14 @@
   <meta property="og:site_name" content="VoltPC">
   <meta property="og:title" content="VoltPC Apex – Komputer Gamingowy Ryzen 7 9800X3D &amp; RTX 5070 Ti">
   <meta property="og:description" content="Przetestowany przez 24h w OCCT zestaw do gier w 1440p i 4K. 3 lata gwarancji Door-to-Door i możliwość rozbudowy dysku oraz pamięci RAM.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
-  <meta property="og:url" content="https://voltpc.pl/produkt.html">
+  <meta property="og:image" content="https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/img/pc-apex.jpg">
+  <meta property="og:url" content="https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/produkt.html">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Lora:wght@600;700&amp;display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
   {
@@ -22,8 +25,8 @@
     "@type": "Product",
     "name": "Komputer Gamingowy VoltPC Apex – AMD Ryzen 7 9800X3D / RTX 5070 Ti",
     "image": [
-      "https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=80"
+      "https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/img/pc-apex.jpg",
+      "https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/img/pc-nova.jpg"
     ],
     "description": "Gotowy zestaw komputerowy dla graczy i twórców z procesorem AMD Ryzen 7 9800X3D, kartą graficzną NVIDIA GeForce RTX 5070 Ti 16 GB, pamięcią 32 GB DDR5 6000 MHz CL30 oraz dyskiem 2 TB NVMe PCIe 4.0.",
     "sku": "VPC-APX-5070TI",
@@ -33,7 +36,7 @@
     },
     "offers": {
       "@type": "Offer",
-      "url": "https://voltpc.pl/produkt.html",
+      "url": "https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/produkt.html",
       "priceCurrency": "PLN",
       "price": "8499.00",
       "priceValidUntil": "2026-12-31",
@@ -65,7 +68,7 @@
               <a class="nav-link" href="index.html">Start</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="sklep.html">Sklep</a>
+              <a class="nav-link active" aria-current="page" href="sklep.html">Sklep</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="index.html#konfigurator">Konfigurator</a>
@@ -76,13 +79,17 @@
             <li class="nav-item">
               <a class="nav-link" href="kontakt.html">Kontakt</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="konto.html">Moje konto</a>
-            </li>
             <li class="nav-item ms-lg-2">
-              <a class="nav-link nav-cart-link" href="koszyk.html">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
-                <span>Koszyk (<span class="js-cart-count">0</span>)</span>
+              <a class="nav-link nav-icon-link" href="konto.html" aria-label="Moje konto">
+                <i class="bi bi-person" aria-hidden="true"></i>
+                <span class="d-lg-none">Moje konto</span>
+              </a>
+            </li>
+            <li class="nav-item ms-lg-1">
+              <a class="nav-link nav-cart-link" href="koszyk.html" aria-label="Koszyk">
+                <i class="bi bi-cart" aria-hidden="true"></i>
+                <span class="d-lg-none">Koszyk</span>
+                <span class="badge badge-cart-count js-cart-count">2</span>
               </a>
             </li>
           </ul>
@@ -109,21 +116,21 @@
         <div class="row g-4 g-lg-5 align-items-start">
           <!-- Galeria produktu -->
           <div class="col-12 col-lg-6">
-            <img id="produkt-zdjecie-glowne" src="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" class="product-main-image img-fluid mb-3" alt="Komputer gamingowy VoltPC Apex z panelem ze szkła hartowanego i chłodzeniem wodnym AIO" width="1100" height="825">
+            <img id="produkt-zdjecie-glowne" src="img/pc-apex.jpg" class="product-main-image img-fluid mb-3" alt="Komputer gamingowy VoltPC Apex z panelem ze szkła hartowanego i chłodzeniem wodnym AIO" width="1100" height="825">
             <div class="row g-3" role="group" aria-label="Miniatury galerii produktu">
               <div class="col-4">
-                <button type="button" class="product-thumb-btn product-thumb-active js-product-thumb" aria-pressed="true" data-full-src="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" data-full-alt="Komputer gamingowy VoltPC Apex z panelem ze szkła hartowanego i chłodzeniem wodnym AIO">
-                  <img src="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=400&amp;q=80" class="product-thumb img-fluid" alt="Widok główny wnętrza komputera VoltPC Apex" width="400" height="250">
+                <button type="button" class="product-thumb-btn product-thumb-active js-product-thumb" aria-pressed="true" aria-label="Pokaż zdjęcie 1: widok główny wnętrza VoltPC Apex" data-full-src="img/pc-apex.jpg" data-full-alt="Komputer gamingowy VoltPC Apex z panelem ze szkła hartowanego i chłodzeniem wodnym AIO">
+                  <img src="img/pc-apex.jpg" class="product-thumb img-fluid" alt="Widok główny wnętrza komputera VoltPC Apex" width="400" height="250">
                 </button>
               </div>
               <div class="col-4">
-                <button type="button" class="product-thumb-btn js-product-thumb" aria-pressed="false" data-full-src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" data-full-alt="Zbliżenie na kartę graficzną GeForce RTX 5070 Ti 16 GB w zestawie VoltPC Apex">
-                  <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&amp;fit=crop&amp;w=400&amp;q=80" class="product-thumb img-fluid" alt="Zbliżenie na kartę graficzną GeForce RTX 5070 Ti zainstalowaną w zestawie" width="400" height="250">
+                <button type="button" class="product-thumb-btn js-product-thumb" aria-pressed="false" aria-label="Pokaż zdjęcie 2: zbliżenie na kartę graficzną RTX 5070 Ti" data-full-src="img/gpu-rtx.jpg" data-full-alt="Zbliżenie na kartę graficzną GeForce RTX 5070 Ti 16 GB w zestawie VoltPC Apex">
+                  <img src="img/gpu-rtx.jpg" class="product-thumb img-fluid" alt="Zbliżenie na kartę graficzną GeForce RTX 5070 Ti zainstalowaną w zestawie" width="400" height="250">
                 </button>
               </div>
               <div class="col-4">
-                <button type="button" class="product-thumb-btn js-product-thumb" aria-pressed="false" data-full-src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" data-full-alt="Stanowisko testowe w pracowni VoltPC z obudową komputera VoltPC Apex">
-                  <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&amp;fit=crop&amp;w=400&amp;q=80" class="product-thumb img-fluid" alt="Stanowisko testowe z obudową VoltPC Apex podczas pomiarów temperatur" width="400" height="250">
+                <button type="button" class="product-thumb-btn js-product-thumb" aria-pressed="false" aria-label="Pokaż zdjęcie 3: stanowisko testowe w pracowni VoltPC" data-full-src="img/pc-nova.jpg" data-full-alt="Stanowisko testowe w pracowni VoltPC z obudową komputera VoltPC Apex">
+                  <img src="img/pc-nova.jpg" class="product-thumb img-fluid" alt="Stanowisko testowe z obudową VoltPC Apex podczas pomiarów temperatur" width="400" height="250">
                 </button>
               </div>
             </div>
@@ -137,7 +144,15 @@
               <span class="small text-muted-brand">Kod produktu: VPC-APX-5070TI</span>
             </div>
 
-            <h1 class="h2 mb-3">Komputer Gamingowy VoltPC Apex – Ryzen 7 9800X3D / RTX 5070 Ti</h1>
+            <h1 class="h2 mb-2">Komputer Gamingowy VoltPC Apex – Ryzen 7 9800X3D / RTX 5070 Ti</h1>
+            <div class="rating-stars mb-3" aria-label="Ocena produktu 4,9 na 5 na podstawie 47 opinii">
+              <i class="bi bi-star-fill" aria-hidden="true"></i>
+              <i class="bi bi-star-fill" aria-hidden="true"></i>
+              <i class="bi bi-star-fill" aria-hidden="true"></i>
+              <i class="bi bi-star-fill" aria-hidden="true"></i>
+              <i class="bi bi-star-fill" aria-hidden="true"></i>
+              <span class="rating-stars-label">4,9 / 5 (47 opinii)</span>
+            </div>
             <p class="text-muted-brand mb-4">Zbalansowana maszyna do gier w rozdzielczości 1440p przy wysokim odświeżaniu oraz płynnej rozgrywki w 4K z Ray Tracingiem. Złożony ręcznie w Polsce, z cichym chłodzeniem wodnym 360 mm i pełnym raportem stabilności.</p>
 
             <div class="card p-3 p-md-4 mb-4">
@@ -149,7 +164,7 @@
                 <span class="badge badge-soft">36 mies. gwarancji</span>
               </div>
 
-              <form id="formularz-produktu" action="koszyk.html" method="get" data-base-price="8499" data-product-id="voltpc-apex-5070ti" data-product-name="VoltPC Apex – Ryzen 7 9800X3D / RTX 5070 Ti" data-product-image="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=240&amp;q=80">
+              <form id="formularz-produktu" action="koszyk.html" method="get" data-base-price="8499" data-product-id="voltpc-apex-5070ti" data-product-name="VoltPC Apex – Ryzen 7 9800X3D / RTX 5070 Ti" data-product-image="img/pc-apex.jpg">
                 <div class="mb-3">
                   <label for="wariant-ssd" class="form-label">Pojemność dysku SSD NVMe</label>
                   <select id="wariant-ssd" name="ssd" class="form-select js-variant-select">
@@ -167,7 +182,7 @@
                   </select>
                 </div>
 
-                <div class="mb-4">
+                <div class="mb-3">
                   <label for="wariant-system" class="form-label">System operacyjny i konfiguracja</label>
                   <select id="wariant-system" name="system" class="form-select js-variant-select">
                     <option value="brak" data-delta="0" data-label="Bez systemu" selected>Bez systemu (BIOS i sterowniki gotowe do instalacji)</option>
@@ -176,8 +191,13 @@
                   </select>
                 </div>
 
+                <div class="mb-4">
+                  <label for="produkt-ilosc" class="form-label">Liczba sztuk</label>
+                  <input type="number" id="produkt-ilosc" name="ilosc" class="form-control qty-input" value="1" min="1" max="10">
+                </div>
+
                 <div class="d-grid gap-2">
-                  <button type="submit" class="btn btn-cta btn-lg">Do koszyka</button>
+                  <button type="submit" class="btn btn-cta btn-lg">Dodaj do koszyka</button>
                   <a href="index.html#konfigurator" class="btn btn-outline-brand">Zmień inne podzespoły w konfiguratorze</a>
                 </div>
               </form>
@@ -194,27 +214,26 @@
           </div>
         </div>
 
-        <!-- Zakładki z opisem, wydajnością i dostawą -->
+        <!-- Zakładki: Opis, Parametry, Opinie -->
         <div class="mt-5" id="szczegoly-zestawu">
           <ul class="nav nav-tabs" id="produktZakladki" role="tablist">
             <li class="nav-item" role="presentation">
-              <button class="nav-link active" id="tab-opis-btn" data-bs-toggle="tab" data-bs-target="#tab-opis" type="button" role="tab" aria-controls="tab-opis" aria-selected="true">Opis zestawu</button>
+              <button class="nav-link active" id="tab-opis-btn" data-bs-toggle="tab" data-bs-target="#tab-opis" type="button" role="tab" aria-controls="tab-opis" aria-selected="true">Opis</button>
             </li>
             <li class="nav-item" role="presentation">
-              <button class="nav-link" id="tab-wydajnosc-btn" data-bs-toggle="tab" data-bs-target="#tab-wydajnosc" type="button" role="tab" aria-controls="tab-wydajnosc" aria-selected="false">Wydajność w grach</button>
+              <button class="nav-link" id="tab-parametry-btn" data-bs-toggle="tab" data-bs-target="#tab-parametry" type="button" role="tab" aria-controls="tab-parametry" aria-selected="false">Parametry</button>
             </li>
             <li class="nav-item" role="presentation">
-              <button class="nav-link" id="tab-testy-btn" data-bs-toggle="tab" data-bs-target="#tab-testy" type="button" role="tab" aria-controls="tab-testy" aria-selected="false">Testy i gwarancja</button>
+              <button class="nav-link" id="tab-opinie-btn" data-bs-toggle="tab" data-bs-target="#tab-opinie" type="button" role="tab" aria-controls="tab-opinie" aria-selected="false">Opinie (47)</button>
             </li>
           </ul>
           <div class="tab-content card border-top-0 rounded-top-0 p-4" id="produktZakladkiTresc">
             <div class="tab-pane fade show active" id="tab-opis" role="tabpanel" aria-labelledby="tab-opis-btn">
               <h2 class="h4 mb-3">Stworzony z myślą o maksymalnej płynności i ciszy</h2>
               <p>Sercem zestawu <strong>VoltPC Apex</strong> jest procesor <strong>AMD Ryzen 7 9800X3D</strong> wykorzystujący drugą generację pamięci 3D V-Cache. Zapewnia to wyjątkowo wysoki i stabilny wskaźnik 1% Low FPS w wymagających grach sieciowych oraz tytułach AAA z otwartym światem.</p>
-              <p class="mb-0">Połączenie go z kartą <strong>NVIDIA GeForce RTX 5070 Ti 16 GB</strong>, przewiewną obudową Lian Li Lancool 216 Mesh oraz zasilaczem ATX 3.1 o mocy 850 W z certyfikatem 80 Plus Gold gwarantuje niskie temperatury, cichą pracę wentylatorów i solidną bazę do ewentualnej rozbudowy w kolejnych latach.</p>
-            </div>
-            <div class="tab-pane fade" id="tab-wydajnosc" role="tabpanel" aria-labelledby="tab-wydajnosc-btn">
-              <h2 class="h4 mb-3">Średnia liczba klatek na sekundę (1440p, detale Ultra)</h2>
+              <p class="mb-4">Połączenie go z kartą <strong>NVIDIA GeForce RTX 5070 Ti 16 GB</strong>, przewiewną obudową Lian Li Lancool 216 Mesh oraz zasilaczem ATX 3.1 o mocy 850 W z certyfikatem 80 Plus Gold gwarantuje niskie temperatury, cichą pracę wentylatorów i solidną bazę do ewentualnej rozbudowy w kolejnych latach.</p>
+
+              <h3 class="h5 mb-3">Średnia liczba klatek na sekundę (1440p i 4K)</h3>
               <div class="table-responsive">
                 <table class="table table-brand table-striped">
                   <thead>
@@ -254,72 +273,195 @@
                 </table>
               </div>
             </div>
-            <div class="tab-pane fade" id="tab-testy" role="tabpanel" aria-labelledby="tab-testy-btn">
-              <h2 class="h4 mb-3">Procedura kontroli jakości VoltPC</h2>
-              <p>Przed zapakowaniem komputer przechodzi pełną ścieżkę diagnostyczną: aktualizację BIOS płyty głównej, włączenie profilu pamięci EXPO, 6-godzinny test obciążeniowy CPU + GPU w OCCT, pętlę 3DMark oraz weryfikację temperatur sekcji zasilania VRM. Urządzenie objęte jest 36-miesięczną gwarancją Door-to-Door bez plomb ograniczających samodzielną rozbudowę dysków.</p>
+
+            <div class="tab-pane fade" id="tab-parametry" role="tabpanel" aria-labelledby="tab-parametry-btn">
+              <h2 class="h4 mb-3">Pełna specyfikacja techniczna</h2>
+              <div class="table-responsive mb-4">
+                <table class="table table-brand table-striped">
+                  <thead>
+                    <tr>
+                      <th scope="col">Podzespół / Parametr</th>
+                      <th scope="col">Dokładny model i specyfikacja</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Procesor (CPU)</th>
+                      <td>AMD Ryzen 7 9800X3D (8 rdzeni / 16 wątków, 4,7–5,2 GHz, 96 MB pamięci L3 3D V-Cache)</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Chłodzenie procesora</th>
+                      <td>Chłodzenie wodne AIO 360 mm ARGB (cicha pompa PWM, pasta termoprzewodząca Thermal Grizzly)</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Płyta główna</th>
+                      <td>Chipset AMD B850 / X870 ATX, mocna sekcja zasilania 14+2+1 faz, Wi-Fi 7, Bluetooth 5.4, LAN 2,5 Gb/s</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Karta graficzna (GPU)</th>
+                      <td>NVIDIA GeForce RTX 5070 Ti 16 GB GDDR7 OC (256-bit, chłodzenie 3-wentylatorowe, 3× DisplayPort 2.1, 1× HDMI 2.1b)</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Pamięć RAM</th>
+                      <td>32 GB (2×16 GB) DDR5 6000 MHz CL30 z profilem AMD EXPO (2 wolne sloty na rozbudowę)</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Dysk SSD</th>
+                      <td>2 TB M.2 NVMe PCIe 4.0 x4 (odczyt do 7300 MB/s, zapis do 6800 MB/s) z radiatorem płyty głównej</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Zasilacz (PSU)</th>
+                      <td>850 W 80 Plus Gold, w pełni modularny, zgodny ze standardem ATX 3.1 (natywny kabel 12V-2x6)</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Obudowa</th>
+                      <td>Lian Li Lancool 216 Mesh (front z siatki, szkło hartowane, filtry przeciwkurzowe, USB-C na froncie)</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Wymiary i waga</th>
+                      <td>481 × 235 × 492 mm (wys. × szer. × gł.), ok. 14,5 kg</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Gwarancja i serwis</th>
+                      <td>36 miesięcy Door-to-Door VoltPC, brak plomb na panelu bocznym</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="small text-muted-brand mb-3">Przed wysyłką komputer przechodzi aktualizację BIOS, włączenie profilu EXPO oraz 24-godzinny pakiet testów stabilności OCCT + 3DMark + MemTest86.</p>
               <a href="kontakt.html#formularz-kontaktowy" class="btn btn-outline-brand">Masz pytania o konfigurację? Zapytaj technika</a>
+            </div>
+
+            <div class="tab-pane fade" id="tab-opinie" role="tabpanel" aria-labelledby="tab-opinie-btn">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+                <div>
+                  <h2 class="h4 mb-1">Zweryfikowane opinie klientów</h2>
+                  <p class="small text-muted-brand mb-0">Średnia ocena <strong>4,9 / 5</strong> na podstawie 47 potwierdzonych zakupów.</p>
+                </div>
+                <span class="badge badge-brand">100% poleca ten zestaw</span>
+              </div>
+              <div class="d-flex flex-column gap-3">
+                <article class="review-card">
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                    <strong class="comment-author">Paweł Kaczmarek</strong>
+                    <div class="rating-stars" aria-label="Ocena 5 na 5">
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <span class="rating-stars-label">5/5 • 14.11.2026</span>
+                    </div>
+                  </div>
+                  <p class="mb-0">Zestaw przyszedł idealnie zabezpieczony pianką Instapak, w środku porządek w kablach jak ze zdjęcia. W 1440p kultura pracy chłodzenia AIO jest rewelacyjna — nawet po kilku godzinach w Cyberpunku komputer pozostaje cichy.</p>
+                </article>
+                <article class="review-card">
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                    <strong class="comment-author">Aleksandra Majewska</strong>
+                    <div class="rating-stars" aria-label="Ocena 5 na 5">
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <span class="rating-stars-label">5/5 • 02.11.2026</span>
+                    </div>
+                  </div>
+                  <p class="mb-0">Wybrałam wariant z 64 GB RAM do DaVinci Resolve i gier po pracy. Ogromny plus za wydrukowany raport z testów temperatur oraz oryginalne pudełka od wszystkich podzespołów w przesyłce.</p>
+                </article>
+                <article class="review-card">
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                    <strong class="comment-author">Damian Wójcik</strong>
+                    <div class="rating-stars" aria-label="Ocena 4,5 na 5">
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-half" aria-hidden="true"></i>
+                      <span class="rating-stars-label">4,5/5 • 22.10.2026</span>
+                    </div>
+                  </div>
+                  <p class="mb-0">Świetna wydajność w CS2 i grach fabularnych. Odbierałem komputer osobiście w Warszawie — technik omówił profil EXPO i krzywą wentylatorów przed zapakowaniem sprzętu.</p>
+                </article>
+              </div>
             </div>
           </div>
         </div>
 
-        <!-- Pełna tabela ze specyfikacją techniczną -->
-        <div class="mt-5" id="specyfikacja-techniczna">
-          <h2 class="h3 mb-3">Pełna specyfikacja techniczna</h2>
-          <div class="card overflow-hidden">
-            <div class="table-responsive">
-              <table class="table table-brand table-striped">
-                <thead>
-                  <tr>
-                    <th scope="col">Podzespół / Parametr</th>
-                    <th scope="col">Dokładny model i specyfikacja</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row">Procesor (CPU)</th>
-                    <td>AMD Ryzen 7 9800X3D (8 rdzeni / 16 wątków, 4,7–5,2 GHz, 96 MB pamięci L3 3D V-Cache)</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Chłodzenie procesora</th>
-                    <td>Chłodzenie wodne AIO 360 mm ARGB (cicha pompa PWM, pasta termoprzewodząca Thermal Grizzly)</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Płyta główna</th>
-                    <td>Chipset AMD B850 / X870 ATX, mocna sekcja zasilania 14+2+1 faz, Wi-Fi 7, Bluetooth 5.4, LAN 2,5 Gb/s</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Karta graficzna (GPU)</th>
-                    <td>NVIDIA GeForce RTX 5070 Ti 16 GB GDDR7 OC (256-bit, chłodzenie 3-wentylatorowe, 3× DisplayPort 2.1, 1× HDMI 2.1b)</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Pamięć RAM</th>
-                    <td>32 GB (2×16 GB) DDR5 6000 MHz CL30 z profilem AMD EXPO (2 wolne sloty na rozbudowę)</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Dysk SSD</th>
-                    <td>2 TB M.2 NVMe PCIe 4.0 x4 (odczyt do 7300 MB/s, zapis do 6800 MB/s) z radiatorem płyty głównej</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Zasilacz (PSU)</th>
-                    <td>850 W 80 Plus Gold, w pełni modularny, zgodny ze standardem ATX 3.1 (natywny kabel 12V-2x6)</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Obudowa</th>
-                    <td>Lian Li Lancool 216 Mesh (front z siatki, szkło hartowane, filtry przeciwkurzowe, USB-C na froncie)</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Wymiary i waga</th>
-                    <td>481 × 235 × 492 mm (wys. × szer. × gł.), ok. 14,5 kg</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Gwarancja i serwis</th>
-                    <td>36 miesięcy Door-to-Door VoltPC, brak plomb na panelu bocznym</td>
-                  </tr>
-                </tbody>
-              </table>
+        <!-- Sekcja Mogą Cię zainteresować -->
+        <section class="mt-5 pt-4 border-top" aria-labelledby="naglowek-polecane-produkty">
+          <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+            <div>
+              <span class="section-eyebrow">Zobacz również</span>
+              <h2 id="naglowek-polecane-produkty" class="h3 mb-0">Mogą Cię zainteresować</h2>
+            </div>
+            <a href="sklep.html" class="btn btn-outline-brand">Wszystkie zestawy PC</a>
+          </div>
+          <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
+            <div class="col">
+              <article class="card product-card h-100">
+                <img src="img/pc-nova.jpg" class="card-img-top img-fluid" alt="Komputer gamingowy VoltPC Nova RTX 5060 Ti" width="800" height="500">
+                <div class="card-body d-flex flex-column">
+                  <div class="mb-2"><span class="badge badge-cta">Promocja</span></div>
+                  <h3 class="h5 card-title">VoltPC Nova RTX 5060 Ti</h3>
+                  <p class="small text-muted-brand mb-3">Ryzen 5 7500F • RTX 5060 Ti 16 GB • 32 GB DDR5</p>
+                  <div class="card-footer-cta">
+                    <div class="price-row mb-3">
+                      <span class="price-tag">4 899 zł</span>
+                      <del class="price-old">5 199 zł</del>
+                    </div>
+                    <a href="produkt.html" class="btn btn-outline-brand w-100">Zobacz szczegóły</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card product-card h-100">
+                <img src="img/pc-apex.jpg" class="card-img-top img-fluid" alt="Komputer gamingowy VoltPC Fury RX 9070 XT" width="800" height="500">
+                <div class="card-body d-flex flex-column">
+                  <div class="mb-2"><span class="badge badge-secondary-brand">Gaming 1440p Ultra</span></div>
+                  <h3 class="h5 card-title">VoltPC Fury RX 9070 XT</h3>
+                  <p class="small text-muted-brand mb-3">Ryzen 7 9800X3D • RX 9070 XT 16 GB • 32 GB DDR5</p>
+                  <div class="card-footer-cta">
+                    <div class="price-row mb-3">
+                      <span class="price-tag">7 499 zł</span>
+                      <del class="price-old">7 899 zł</del>
+                    </div>
+                    <a href="produkt.html" class="btn btn-outline-brand w-100">Zobacz szczegóły</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card product-card h-100">
+                <img src="img/pc-titan.jpg" class="card-img-top img-fluid" alt="Komputer 4K VoltPC Titan RTX 5080" width="800" height="500">
+                <div class="card-body d-flex flex-column">
+                  <div class="mb-2"><span class="badge badge-brand">Gaming 4K Ultra</span></div>
+                  <h3 class="h5 card-title">VoltPC Titan RTX 5080</h3>
+                  <p class="small text-muted-brand mb-3">Ryzen 7 9800X3D • RTX 5080 16 GB • 64 GB DDR5</p>
+                  <div class="card-footer-cta">
+                    <p class="price-tag mb-3">12 499 zł</p>
+                    <a href="produkt.html" class="btn btn-outline-brand w-100">Zobacz szczegóły</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card product-card h-100">
+                <img src="img/pc-studio.jpg" class="card-img-top img-fluid" alt="Stacja robocza VoltPC Studio Work Pro" width="800" height="500">
+                <div class="card-body d-flex flex-column">
+                  <div class="mb-2"><span class="badge badge-secondary-brand">Stacja robocza PRO</span></div>
+                  <h3 class="h5 card-title">VoltPC Studio Work Pro</h3>
+                  <p class="small text-muted-brand mb-3">Ryzen 9 9950X • RTX 5070 Ti 16 GB • 64 GB DDR5</p>
+                  <div class="card-footer-cta">
+                    <p class="price-tag mb-3">10 999 zł</p>
+                    <a href="produkt.html" class="btn btn-outline-brand w-100">Zobacz szczegóły</a>
+                  </div>
+                </div>
+              </article>
             </div>
           </div>
-        </div>
+        </section>
       </div>
     </section>
   </main>

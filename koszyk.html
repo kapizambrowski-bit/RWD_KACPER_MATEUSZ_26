@@ -10,19 +10,22 @@
   <meta property="og:site_name" content="VoltPC">
   <meta property="og:title" content="Koszyk zakupowy | VoltPC">
   <meta property="og:description" content="Podsumowanie wybranych zestawów komputerowych i usług montażu w sklepie VoltPC.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
-  <meta property="og:url" content="https://voltpc.pl/koszyk.html">
+  <meta property="og:image" content="https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/img/pc-apex.jpg">
+  <meta property="og:url" content="https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/koszyk.html">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Lora:wght@600;700&amp;display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ComputerStore",
     "name": "VoltPC – Koszyk zakupowy",
-    "url": "https://voltpc.pl/koszyk.html",
-    "image": "https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&fit=crop&w=1200&q=80",
+    "url": "https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/koszyk.html",
+    "image": "https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/img/pc-apex.jpg",
     "description": "Koszyk zakupowy sklepu komputerowego VoltPC z gotowymi zestawami PC oraz usługami montażu.",
     "telephone": "+48 22 418 72 90",
     "email": "kontakt@voltpc.pl",
@@ -65,13 +68,17 @@
             <li class="nav-item">
               <a class="nav-link" href="kontakt.html">Kontakt</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="konto.html">Moje konto</a>
-            </li>
             <li class="nav-item ms-lg-2">
-              <a class="nav-link nav-cart-link active" aria-current="page" href="koszyk.html">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
-                <span>Koszyk (<span class="js-cart-count">0</span>)</span>
+              <a class="nav-link nav-icon-link" href="konto.html" aria-label="Moje konto">
+                <i class="bi bi-person" aria-hidden="true"></i>
+                <span class="d-lg-none">Moje konto</span>
+              </a>
+            </li>
+            <li class="nav-item ms-lg-1">
+              <a class="nav-link nav-cart-link active" aria-current="page" href="koszyk.html" aria-label="Koszyk">
+                <i class="bi bi-cart" aria-hidden="true"></i>
+                <span class="d-lg-none">Koszyk</span>
+                <span class="badge badge-cart-count js-cart-count">2</span>
               </a>
             </li>
           </ul>
@@ -103,7 +110,7 @@
         <div class="row g-4 align-items-start">
           <!-- Lewa kolumna: pusty koszyk lub tabela produktów -->
           <div class="col-12 col-lg-8">
-            <div id="koszyk-pusty" class="empty-state-box mb-4">
+            <div id="koszyk-pusty" class="empty-state-box d-none mb-4">
               <h2 class="h4 mb-2">Twój koszyk jest obecnie pusty</h2>
               <p class="text-muted-brand mb-4">Wybierz gotowy, przetestowany zestaw PC z naszego sklepu albo skompletuj własny komputer w konfiguratorze.</p>
               <div class="d-flex flex-wrap justify-content-center gap-3">
@@ -112,7 +119,7 @@
               </div>
             </div>
 
-            <div id="koszyk-zawartosc" class="d-none">
+            <div id="koszyk-zawartosc">
               <div class="card overflow-hidden mb-4">
                 <div class="table-responsive">
                   <table class="table table-brand align-middle">
@@ -122,10 +129,55 @@
                         <th scope="col">Cena jedn.</th>
                         <th scope="col">Ilość</th>
                         <th scope="col">Wartość</th>
-                        <th scope="col">Akcja</th>
+                        <th scope="col">Usuń</th>
                       </tr>
                     </thead>
-                    <tbody id="koszyk-wiersze"></tbody>
+                    <tbody id="koszyk-wiersze">
+                      <tr>
+                        <td>
+                          <div class="d-flex align-items-center gap-3">
+                            <img src="img/pc-apex.jpg" class="cart-thumb img-fluid" alt="Miniatura produktu VoltPC Apex RTX 5070 Ti" width="72" height="54">
+                            <div>
+                              <a href="produkt.html" class="cart-item-link fw-bold text-decoration-none">VoltPC Apex RTX 5070 Ti</a>
+                              <p class="small text-muted-brand mb-0">Ryzen 7 9800X3D • RTX 5070 Ti 16 GB • 32 GB DDR5 • 2 TB NVMe</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td class="text-nowrap">8 499 zł</td>
+                        <td>
+                          <label class="visually-hidden" for="koszyk-ilosc-0">Ilość sztuk produktu VoltPC Apex RTX 5070 Ti</label>
+                          <input type="number" id="koszyk-ilosc-0" class="form-control qty-input" min="1" max="10" value="1">
+                        </td>
+                        <td class="fw-bold text-nowrap">8 499 zł</td>
+                        <td>
+                          <button type="button" class="btn btn-outline-danger-brand" aria-label="Usuń">
+                            <i class="bi bi-trash" aria-hidden="true"></i>
+                          </button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <div class="d-flex align-items-center gap-3">
+                            <img src="img/pc-nova.jpg" class="cart-thumb img-fluid" alt="Miniatura produktu VoltPC Nova RTX 5060 Ti" width="72" height="54">
+                            <div>
+                              <a href="produkt.html" class="cart-item-link fw-bold text-decoration-none">VoltPC Nova RTX 5060 Ti</a>
+                              <p class="small text-muted-brand mb-0">Ryzen 5 7500F • RTX 5060 Ti 16 GB • 32 GB DDR5 • 1 TB NVMe</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td class="text-nowrap">4 899 zł</td>
+                        <td>
+                          <label class="visually-hidden" for="koszyk-ilosc-1">Ilość sztuk produktu VoltPC Nova RTX 5060 Ti</label>
+                          <input type="number" id="koszyk-ilosc-1" class="form-control qty-input" min="1" max="10" value="1">
+                        </td>
+                        <td class="fw-bold text-nowrap">4 899 zł</td>
+                        <td>
+                          <button type="button" class="btn btn-outline-danger-brand" aria-label="Usuń">
+                            <i class="bi bi-trash" aria-hidden="true"></i>
+                          </button>
+                        </td>
+                      </tr>
+                    </tbody>
                   </table>
                 </div>
               </div>
@@ -134,12 +186,10 @@
               <div class="card p-3 p-md-4 mb-4">
                 <h2 class="h5 mb-2">Masz kod rabatowy lub voucher?</h2>
                 <p class="small text-muted-brand mb-3">Użyj kodu promocyjnego <strong>VOLTPC2026</strong>, aby naliczyć <strong>-5% rabatu</strong> na całe zamówienie.</p>
-                <form id="formularz-kuponu" action="koszyk.html#podsumowanie-koszyka" method="get" class="row g-3 align-items-end">
-                  <div class="col-12 col-sm-8">
-                    <label for="kod-rabatowy" class="form-label">Kod promocyjny</label>
+                <form id="formularz-kuponu" action="koszyk.html#podsumowanie-koszyka" method="get">
+                  <label for="kod-rabatowy" class="form-label">Kod promocyjny</label>
+                  <div class="input-group coupon-input-group">
                     <input type="text" id="kod-rabatowy" name="kupon" class="form-control" placeholder="Np. VOLTPC2026">
-                  </div>
-                  <div class="col-12 col-sm-4 d-grid">
                     <button type="submit" class="btn btn-primary-brand">Zastosuj kod</button>
                   </div>
                 </form>
@@ -163,7 +213,7 @@
               <ul class="spec-list mb-3">
                 <li>
                   <span class="spec-key">Wartość produktów</span>
-                  <span class="spec-val text-nowrap" id="suma-czesciowa">0 zł</span>
+                  <span class="spec-val text-nowrap" id="suma-czesciowa">13 398 zł</span>
                 </li>
                 <li id="wiersz-rabatu" class="d-none">
                   <span class="spec-key text-brand-cta">Rabat (VOLTPC2026, -5%)</span>
@@ -180,13 +230,13 @@
               </ul>
               <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
                 <span class="fw-bold">Razem do zapłaty:</span>
-                <span class="price-tag" id="suma-koncowa">0 zł</span>
+                <span class="price-tag" id="suma-koncowa">13 398 zł</span>
               </div>
-              <p class="price-note mb-4">Kwota zawiera podatek VAT 23% (<span id="kwota-vat">0,00 zł</span>).</p>
+              <p class="price-note mb-4">Kwota zawiera podatek VAT 23% (<span id="kwota-vat">2 505,32 zł</span>).</p>
 
               <div class="d-grid gap-2 mb-3">
-                <a href="zamowienie.html" id="przejdz-do-zamowienia" class="btn btn-cta btn-lg d-none">Przejdź do zamówienia</a>
-                <a href="sklep.html" id="przejdz-do-sklepu-koszyk" class="btn btn-primary-brand btn-lg">Wybierz produkty w sklepie</a>
+                <a href="zamowienie.html" id="przejdz-do-zamowienia" class="btn btn-cta btn-lg">Przejdź do kasy</a>
+                <a href="sklep.html" id="przejdz-do-sklepu-koszyk" class="btn btn-primary-brand btn-lg d-none">Wybierz produkty w sklepie</a>
               </div>
               <p class="small text-muted-brand mb-0">Szacowany czas wysyłki gotowego komputera po 24-godzinnych testach OCCT: <strong>2 dni robocze</strong>.</p>
             </div>

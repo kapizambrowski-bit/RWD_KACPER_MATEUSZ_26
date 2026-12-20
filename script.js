@@ -11,6 +11,27 @@
   const VALID_COUPON = 'VOLTPC2026';
   const DISCOUNT_RATE = 0.05;
 
+  const DEFAULT_CART_ITEMS = [
+    {
+      id: 'voltpc-apex-5070ti',
+      name: 'VoltPC Apex RTX 5070 Ti',
+      variant: 'Ryzen 7 9800X3D • RTX 5070 Ti 16 GB • 32 GB DDR5 • 2 TB NVMe',
+      price: 8499,
+      qty: 1,
+      image: 'img/pc-apex.jpg',
+      url: 'produkt.html'
+    },
+    {
+      id: 'voltpc-nova-5060ti',
+      name: 'VoltPC Nova RTX 5060 Ti',
+      variant: 'Ryzen 5 7500F • RTX 5060 Ti 16 GB • 32 GB DDR5 • 1 TB NVMe',
+      price: 4899,
+      qty: 1,
+      image: 'img/pc-nova.jpg',
+      url: 'produkt.html'
+    }
+  ];
+
   const $ = (id) => document.getElementById(id);
 
   function loadJSON(key, fallback) {
@@ -79,8 +100,14 @@
   }
 
   function loadCart() {
-    const items = loadJSON(CART_KEY, []);
-    return Array.isArray(items) ? items : [];
+    try {
+      const raw = localStorage.getItem(CART_KEY);
+      if (raw === null) return DEFAULT_CART_ITEMS.map((item) => ({ ...item }));
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed : DEFAULT_CART_ITEMS.map((item) => ({ ...item }));
+    } catch {
+      return DEFAULT_CART_ITEMS.map((item) => ({ ...item }));
+    }
   }
 
   function saveCart(items) {
@@ -135,7 +162,7 @@
         variant: String(newItem.variant || ''),
         price: Number(newItem.price) || 0,
         qty: Math.min(10, Math.max(1, Number(newItem.qty) || 1)),
-        image: String(newItem.image || 'https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&fit=crop&w=240&q=80'),
+        image: String(newItem.image || 'img/pc-apex.jpg'),
         url: String(newItem.url || 'produkt.html')
       });
     }
@@ -245,9 +272,13 @@
         const tdSubtotal = makeEl('td', 'fw-bold text-nowrap', formatPLN(item.price * item.qty));
 
         const tdAction = makeEl('td');
-        const removeBtn = makeEl('button', 'btn btn-outline-danger-brand', 'Usuń');
+        const removeBtn = makeEl('button', 'btn btn-outline-danger-brand');
         removeBtn.type = 'button';
-        removeBtn.setAttribute('aria-label', `Usuń ${item.name} z koszyka`);
+        removeBtn.setAttribute('aria-label', 'Usuń');
+        removeBtn.title = `Usuń ${item.name} z koszyka`;
+        const trashIcon = makeEl('i', 'bi bi-trash');
+        trashIcon.setAttribute('aria-hidden', 'true');
+        removeBtn.appendChild(trashIcon);
         removeBtn.addEventListener('click', () => {
           const updated = loadCart();
           updated.splice(index, 1);
@@ -372,7 +403,7 @@
         variant: parts.join(' | '),
         price: total,
         qty: 1,
-        image: 'https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=240&q=80',
+        image: 'img/pc-nova.jpg',
         url: 'index.html#konfigurator'
       });
       window.location.href = 'koszyk.html';
@@ -389,7 +420,16 @@
     if (form) {
       const basePrice = Number(form.dataset.basePrice) || 8499;
       const priceEl = $('produkt-cena');
+      const qtyInput = $('produkt-ilosc');
       const selects = Array.from(form.querySelectorAll('select.js-variant-select'));
+
+      const getQty = (writeBack = false) => {
+        if (!qtyInput) return 1;
+        const parsed = parseInt(qtyInput.value, 10);
+        const safe = Number.isNaN(parsed) ? 1 : Math.min(10, Math.max(1, parsed));
+        if (writeBack) qtyInput.value = String(safe);
+        return safe;
+      };
 
       const computeVariant = () => selects.reduce((acc, select) => {
         const opt = select.options[select.selectedIndex];
@@ -400,26 +440,29 @@
         return acc;
       }, { total: basePrice, chosen: [] });
 
-      const updatePriceUI = () => {
-        if (priceEl) priceEl.textContent = formatPLN(computeVariant().total);
+      const updatePriceUI = (writeBack = false) => {
+        if (priceEl) priceEl.textContent = formatPLN(computeVariant().total * getQty(writeBack));
       };
 
-      selects.forEach((s) => s.addEventListener('change', updatePriceUI));
+      selects.forEach((s) => s.addEventListener('change', () => updatePriceUI(false)));
+      qtyInput?.addEventListener('input', () => updatePriceUI(false));
+      qtyInput?.addEventListener('change', () => updatePriceUI(true));
       form.addEventListener('submit', (event) => {
         event.preventDefault();
         const { total, chosen } = computeVariant();
+        const qty = getQty(true);
         addItemToCart({
           id: `${form.dataset.productId || 'voltpc-apex'}-${selects.map((s) => s.value).join('-')}`,
           name: form.dataset.productName || 'VoltPC Apex – Ryzen 7 9800X3D / RTX 5070 Ti',
           variant: chosen.join(' • '),
           price: total,
-          qty: 1,
-          image: form.dataset.productImage || 'https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&fit=crop&w=240&q=80',
+          qty,
+          image: form.dataset.productImage || 'img/pc-apex.jpg',
           url: 'produkt.html'
         });
         window.location.href = 'koszyk.html';
       });
-      updatePriceUI();
+      updatePriceUI(true);
     }
 
     const mainImg = $('produkt-zdjecie-glowne');
@@ -475,7 +518,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     6. Filtrowanie 6 kryteriów i sortowanie (sklep.html)
+     6. Filtrowanie 6 kryteriów, sortowanie i paginacja (sklep.html)
      ------------------------------------------------------------------------ */
   function initShopFilters() {
     const grid = $('siatka-produktow');
@@ -486,10 +529,19 @@
     const countEl = $('liczba-produktow');
     const emptyState = $('brak-wynikow-sklep');
     const sortSelect = $('sortowanie');
+    const paginationNav = $('paginacja-sklepu');
+    const pagePrevItem = $('shop-page-prev');
+    const pageNextItem = $('shop-page-next');
+    const pageNumberItems = [1, 2].map((n) => $(`shop-page-item-${n}`));
+
+    const PER_PAGE = 6;
+    let currentPage = 1;
 
     const getChecked = (name) => Array.from(filterForm.querySelectorAll(`input[name="${name}"]:checked`)).map((i) => i.value);
 
-    function applyFiltersAndSort() {
+    function applyFiltersAndSort(resetPage = false) {
+      if (resetPage) currentPage = 1;
+
       const categories = getChecked('kategoria');
       const ramList = getChecked('ram');
       const ssdList = getChecked('ssd');
@@ -499,34 +551,77 @@
       const selectedCpu = filterForm.querySelector('input[name="procesor"]:checked')?.value || 'wszystkie';
       const selectedGpu = filterForm.querySelector('input[name="gpu"]:checked')?.value || 'wszystkie';
 
-      let visibleCount = 0;
-      cards.forEach((card) => {
+      const sortMode = sortSelect?.value || 'polecane';
+      const sorted = [...cards].sort((a, b) => {
+        if (sortMode === 'cena-rosnaco') return (Number(a.dataset.price) || 0) - (Number(b.dataset.price) || 0);
+        if (sortMode === 'cena-malejaco') return (Number(b.dataset.price) || 0) - (Number(a.dataset.price) || 0);
+        return (Number(a.dataset.order) || 0) - (Number(b.dataset.order) || 0);
+      });
+      sorted.forEach((node) => grid.appendChild(node));
+
+      const matched = sorted.filter((card) => {
         const price = Number(card.dataset.price) || 0;
-        const match = categories.includes(card.dataset.category || '')
+        return categories.includes(card.dataset.category || '')
           && price >= minPrice && price <= maxPrice
           && (selectedCpu === 'wszystkie' || card.dataset.cpu === selectedCpu)
           && (selectedGpu === 'wszystkie' || card.dataset.gpu === selectedGpu)
           && ramList.includes(card.dataset.ram || '')
           && ssdList.includes(card.dataset.ssd || '');
-        card.classList.toggle('d-none', !match);
-        if (match) visibleCount += 1;
       });
 
-      const sortMode = sortSelect?.value || 'polecane';
-      [...cards].sort((a, b) => {
-        if (sortMode === 'cena-rosnaco') return (Number(a.dataset.price) || 0) - (Number(b.dataset.price) || 0);
-        if (sortMode === 'cena-malejaco') return (Number(b.dataset.price) || 0) - (Number(a.dataset.price) || 0);
-        return (Number(a.dataset.order) || 0) - (Number(b.dataset.order) || 0);
-      }).forEach((node) => grid.appendChild(node));
+      const totalPages = Math.max(1, Math.ceil(matched.length / PER_PAGE));
+      currentPage = Math.min(Math.max(1, currentPage), totalPages);
+      const startIdx = (currentPage - 1) * PER_PAGE;
+      const endIdx = startIdx + PER_PAGE;
+      const visibleSet = new Set(matched.slice(startIdx, endIdx));
 
-      if (countEl) countEl.textContent = `Wyświetlono ${visibleCount} z ${cards.length} zestawów PC`;
-      emptyState?.classList.toggle('d-none', visibleCount > 0);
+      cards.forEach((card) => card.classList.toggle('d-none', !visibleSet.has(card)));
+      emptyState?.classList.toggle('d-none', matched.length > 0);
+      paginationNav?.classList.toggle('d-none', matched.length === 0);
+
+      if (countEl) {
+        countEl.textContent = matched.length === 0
+          ? `Wyświetlono 0 z ${cards.length} zestawów PC`
+          : `Wyświetlono ${startIdx + 1}–${Math.min(endIdx, matched.length)} z ${matched.length} zestawów PC`;
+      }
+
+      pageNumberItems.forEach((item, idx) => {
+        if (!item) return;
+        const pageNum = idx + 1;
+        item.classList.toggle('d-none', pageNum > totalPages);
+        setCurrentState(item, currentPage === pageNum, 'page');
+      });
+
+      const multiPage = totalPages >= 2;
+      if (pagePrevItem) {
+        pagePrevItem.classList.toggle('d-none', !multiPage);
+        const link = pagePrevItem.querySelector('.js-shop-page');
+        if (link) link.dataset.page = String(Math.max(1, currentPage - 1));
+        setDisabledState(pagePrevItem, link, currentPage <= 1);
+      }
+      if (pageNextItem) {
+        pageNextItem.classList.toggle('d-none', !multiPage);
+        const link = pageNextItem.querySelector('.js-shop-page');
+        if (link) link.dataset.page = String(Math.min(totalPages, currentPage + 1));
+        setDisabledState(pageNextItem, link, currentPage >= totalPages);
+      }
     }
 
-    filterForm.addEventListener('submit', (e) => { e.preventDefault(); applyFiltersAndSort(); });
-    filterForm.addEventListener('change', applyFiltersAndSort);
-    filterForm.addEventListener('input', (e) => { if (e.target.type === 'number') applyFiltersAndSort(); });
-    sortSelect?.addEventListener('change', applyFiltersAndSort);
+    filterForm.addEventListener('submit', (e) => { e.preventDefault(); applyFiltersAndSort(true); });
+    filterForm.addEventListener('change', () => applyFiltersAndSort(true));
+    filterForm.addEventListener('input', (e) => { if (e.target.type === 'number') applyFiltersAndSort(true); });
+    sortSelect?.addEventListener('change', () => applyFiltersAndSort(true));
+
+    document.querySelectorAll('.js-shop-page').forEach((link) => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        if (link.closest('.page-item')?.classList.contains('disabled')) return;
+        const target = parseInt(link.dataset.page || '1', 10);
+        currentPage = Number.isNaN(target) ? 1 : target;
+        applyFiltersAndSort(false);
+        $('katalog-produktow')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
 
     document.querySelectorAll('.js-reset-filters').forEach((btn) => {
       btn.addEventListener('click', (e) => {
@@ -537,11 +632,11 @@
         if ($('cpu-wszystkie')) $('cpu-wszystkie').checked = true;
         if ($('gpu-wszystkie')) $('gpu-wszystkie').checked = true;
         if (sortSelect) sortSelect.value = 'polecane';
-        applyFiltersAndSort();
+        applyFiltersAndSort(true);
       });
     });
 
-    applyFiltersAndSort();
+    applyFiltersAndSort(true);
   }
 
   /* ------------------------------------------------------------------------
@@ -875,7 +970,11 @@
     const lastOrderId = readSessionOnce(LAST_ORDER_KEY);
     const newOrderMsg = $('komunikat-nowe-zamowienie');
     if (lastOrderId && newOrderMsg) {
-      newOrderMsg.textContent = `Dziękujemy za złożenie zamówienia ${lastOrderId}! Zestaw trafił do kolejki naszej montażowni w Warszawie.`;
+      newOrderMsg.textContent = '';
+      newOrderMsg.append(
+        makeEl('strong', 'alert-heading d-block mb-1', `Dziękujemy za złożenie zamówienia ${lastOrderId}!`),
+        document.createTextNode('Zestaw trafił do kolejki naszej montażowni w Warszawie i wkrótce przejdzie 24-godzinne testy OCCT.')
+      );
       newOrderMsg.classList.remove('d-none');
     }
   }
@@ -911,7 +1010,7 @@
       addSummaryRow('Koszyk jest pusty', formatPLN(0));
       if (totalEl) totalEl.textContent = formatPLN(0);
       if (vatEl) vatEl.textContent = formatPLN(0, true);
-      if (submitBtn) submitBtn.textContent = 'Zamawiam i płacę (0 zł)';
+      if (submitBtn) submitBtn.textContent = 'Kupuję i płacę (0 zł)';
     } else {
       emptyNotice?.classList.add('d-none');
       cart.forEach((item) => addSummaryRow(`${item.name} (${item.qty} szt.)`, formatPLN(item.price * item.qty)));
@@ -919,7 +1018,20 @@
       addSummaryRow('Dostawa i ubezpieczenie', '0 zł');
       if (totalEl) totalEl.textContent = formatPLN(totals.total);
       if (vatEl) vatEl.textContent = formatPLN(totals.vat, true);
-      if (submitBtn) submitBtn.textContent = `Zamawiam i płacę (${formatPLN(totals.total)})`;
+      if (submitBtn) submitBtn.textContent = `Kupuję i płacę (${formatPLN(totals.total)})`;
+    }
+
+    const invoiceCheckbox = $('zam-faktura');
+    const nipInput = $('zam-nip');
+    if (invoiceCheckbox && nipInput) {
+      const syncInvoice = () => {
+        nipInput.required = invoiceCheckbox.checked;
+      };
+      invoiceCheckbox.addEventListener('change', () => {
+        syncInvoice();
+        if (invoiceCheckbox.checked) nipInput.focus();
+      });
+      syncInvoice();
     }
 
     const fillIfEmpty = (id, val) => {

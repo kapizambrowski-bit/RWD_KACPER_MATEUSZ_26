@@ -10,19 +10,22 @@
   <meta property="og:site_name" content="VoltPC">
   <meta property="og:title" content="VoltPC – Gotowe zestawy PC i składanie komputerów na miarę">
   <meta property="og:description" content="Wybierz przetestowany zestaw gamingowy lub skompletuj własny komputer PC z pomocą ekspertów VoltPC. 24h testy OCCT i 3 lata gwarancji.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
-  <meta property="og:url" content="https://voltpc.pl/index.html">
+  <meta property="og:image" content="https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/img/pc-nova.jpg">
+  <meta property="og:url" content="https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/index.html">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Lora:wght@600;700&amp;display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ComputerStore",
     "name": "VoltPC – Pracownia Komputerowa",
-    "url": "https://voltpc.pl/",
-    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=80",
+    "url": "https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/",
+    "image": "https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/img/pc-nova.jpg",
     "description": "Polski sklep komputerowy specjalizujący się w gotowych zestawach PC dla graczy i profesjonalistów oraz składaniu komputerów na zamówienie.",
     "telephone": "+48 22 418 72 90",
     "email": "kontakt@voltpc.pl",
@@ -80,13 +83,17 @@
             <li class="nav-item">
               <a class="nav-link" href="kontakt.html">Kontakt</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="konto.html">Moje konto</a>
-            </li>
             <li class="nav-item ms-lg-2">
-              <a class="nav-link nav-cart-link" href="koszyk.html">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
-                <span>Koszyk (<span class="js-cart-count">0</span>)</span>
+              <a class="nav-link nav-icon-link" href="konto.html" aria-label="Moje konto">
+                <i class="bi bi-person" aria-hidden="true"></i>
+                <span class="d-lg-none">Moje konto</span>
+              </a>
+            </li>
+            <li class="nav-item ms-lg-1">
+              <a class="nav-link nav-cart-link" href="koszyk.html" aria-label="Koszyk">
+                <i class="bi bi-cart" aria-hidden="true"></i>
+                <span class="d-lg-none">Koszyk</span>
+                <span class="badge badge-cart-count js-cart-count">2</span>
               </a>
             </li>
           </ul>
@@ -125,7 +132,7 @@
           </div>
           <div class="col-12 col-lg-5">
             <article class="hero-showcase-card">
-              <img src="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" class="img-fluid" alt="Wnętrze gamingowego komputera PC VoltPC Apex z podświetleniem chłodzenia i uporządkowanym okablowaniem" width="1000" height="625">
+              <img src="img/pc-apex.jpg" class="img-fluid" alt="Wnętrze gamingowego komputera PC VoltPC Apex z podświetleniem chłodzenia i uporządkowanym okablowaniem" width="1000" height="625">
               <div class="p-3 p-sm-4">
                 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                   <span class="badge badge-brand">Bestseller 1440p / 4K</span>
@@ -204,7 +211,7 @@
     </section>
 
     <!-- Sekcja Gotowe zestawy PC -->
-    <section class="section-padding" id="gotowe-zestawy">
+    <section class="section-padding" id="sklep">
       <div class="container">
         <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
           <div>
@@ -218,12 +225,20 @@
         <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
           <div class="col">
             <article class="card product-card h-100">
-              <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Komputer gamingowy VoltPC Nova do gier w rozdzielczości Full HD" width="800" height="500">
+              <img src="img/pc-nova.jpg" class="card-img-top img-fluid" alt="Komputer gamingowy VoltPC Nova do gier w rozdzielczości Full HD" width="800" height="500">
               <div class="card-body d-flex flex-column">
                 <div class="mb-2">
                   <span class="badge badge-secondary-brand">Gaming 1080p / Do 5000 zł</span>
                 </div>
                 <h3 class="h5 card-title">VoltPC Nova RTX 5060 Ti</h3>
+                <div class="rating-stars mb-1" aria-label="Ocena 4,8 na 5 na podstawie 34 opinii">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-half" aria-hidden="true"></i>
+                  <span class="rating-stars-label">4,8 (34)</span>
+                </div>
                 <ul class="spec-list">
                   <li><span class="spec-key">CPU</span><span class="spec-val">AMD Ryzen 5 7500F</span></li>
                   <li><span class="spec-key">GPU</span><span class="spec-val">RTX 5060 Ti 16 GB</span></li>
@@ -241,12 +256,20 @@
 
           <div class="col">
             <article class="card product-card h-100">
-              <img src="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Komputer gamingowy VoltPC Apex z procesorem Ryzen 7 9800X3D i RTX 5070 Ti" width="800" height="500">
+              <img src="img/pc-apex.jpg" class="card-img-top img-fluid" alt="Komputer gamingowy VoltPC Apex z procesorem Ryzen 7 9800X3D i RTX 5070 Ti" width="800" height="500">
               <div class="card-body d-flex flex-column">
                 <div class="mb-2">
                   <span class="badge badge-cta">Hit 1440p / 4K</span>
                 </div>
                 <h3 class="h5 card-title">VoltPC Apex RTX 5070 Ti</h3>
+                <div class="rating-stars mb-1" aria-label="Ocena 4,9 na 5 na podstawie 47 opinii">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <span class="rating-stars-label">4,9 (47)</span>
+                </div>
                 <ul class="spec-list">
                   <li><span class="spec-key">CPU</span><span class="spec-val">AMD Ryzen 7 9800X3D</span></li>
                   <li><span class="spec-key">GPU</span><span class="spec-val">RTX 5070 Ti 16 GB</span></li>
@@ -264,12 +287,20 @@
 
           <div class="col">
             <article class="card product-card h-100">
-              <img src="https://images.unsplash.com/photo-1619597455322-4fbbd820250a?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Stanowisko gracza z zestawem VoltPC Titan 4K Ultra i wieloma monitorami" width="800" height="500">
+              <img src="img/pc-titan.jpg" class="card-img-top img-fluid" alt="Stanowisko gracza z zestawem VoltPC Titan 4K Ultra i wieloma monitorami" width="800" height="500">
               <div class="card-body d-flex flex-column">
                 <div class="mb-2">
                   <span class="badge badge-brand">Gaming 4K Ultra</span>
                 </div>
                 <h3 class="h5 card-title">VoltPC Titan RTX 5080</h3>
+                <div class="rating-stars mb-1" aria-label="Ocena 5,0 na 5 na podstawie 19 opinii">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <span class="rating-stars-label">5,0 (19)</span>
+                </div>
                 <ul class="spec-list">
                   <li><span class="spec-key">CPU</span><span class="spec-val">AMD Ryzen 7 9800X3D</span></li>
                   <li><span class="spec-key">GPU</span><span class="spec-val">RTX 5080 16 GB</span></li>
@@ -287,12 +318,20 @@
 
           <div class="col">
             <article class="card product-card h-100">
-              <img src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Stacja robocza VoltPC Studio Work Pro na biurku z monitorami do montażu wideo" width="800" height="500">
+              <img src="img/pc-studio.jpg" class="card-img-top img-fluid" alt="Stacja robocza VoltPC Studio Work Pro na biurku z monitorami do montażu wideo" width="800" height="500">
               <div class="card-body d-flex flex-column">
                 <div class="mb-2">
                   <span class="badge badge-secondary-brand">Stacja robocza PRO</span>
                 </div>
                 <h3 class="h5 card-title">VoltPC Studio Work Pro</h3>
+                <div class="rating-stars mb-1" aria-label="Ocena 4,9 na 5 na podstawie 26 opinii">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <span class="rating-stars-label">4,9 (26)</span>
+                </div>
                 <ul class="spec-list">
                   <li><span class="spec-key">CPU</span><span class="spec-val">AMD Ryzen 9 9950X</span></li>
                   <li><span class="spec-key">GPU</span><span class="spec-val">RTX 5070 Ti 16 GB</span></li>
@@ -520,7 +559,7 @@
         <div class="row row-cols-1 row-cols-md-3 g-4">
           <div class="col">
             <article class="card blog-card h-100">
-              <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Zestaw komputerowy na biurku przygotowany do testów wydajności w budżecie do 5000 zł" width="800" height="500">
+              <img src="img/pc-5000.jpg" class="card-img-top img-fluid" alt="Zestaw komputerowy na biurku przygotowany do testów wydajności w budżecie do 5000 zł" width="800" height="500">
               <div class="card-body d-flex flex-column">
                 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                   <span class="badge badge-cta">Polecane zestawy</span>
@@ -535,7 +574,7 @@
 
           <div class="col">
             <article class="card blog-card h-100">
-              <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Zbliżenie na układy elektroniczne nowoczesnej karty graficznej do gier 1440p" width="800" height="500">
+              <img src="img/gpu-rtx.jpg" class="card-img-top img-fluid" alt="Zbliżenie na układy elektroniczne nowoczesnej karty graficznej do gier 1440p" width="800" height="500">
               <div class="card-body d-flex flex-column">
                 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                   <span class="badge badge-secondary-brand">Karty graficzne</span>
@@ -550,7 +589,7 @@
 
           <div class="col">
             <article class="card blog-card h-100">
-              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Płyta główna i ścieżki zasilania podzespołów komputerowych w zbliżeniu" width="800" height="500">
+              <img src="img/hardware-mobo.jpg" class="card-img-top img-fluid" alt="Płyta główna i ścieżki zasilania podzespołów komputerowych w zbliżeniu" width="800" height="500">
               <div class="card-body d-flex flex-column">
                 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                   <span class="badge badge-soft">Zasilanie i chłodzenie</span>

@@ -10,19 +10,22 @@
   <meta property="og:site_name" content="VoltPC">
   <meta property="og:title" content="Sklep komputerowy VoltPC – 12 gotowych zestawów PC">
   <meta property="og:description" content="Sprawdzone komputery gamingowe, zestawy do streamingu i stacje robocze z 24-godzinnymi testami OCCT i 3-letnią gwarancją.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
-  <meta property="og:url" content="https://voltpc.pl/sklep.html">
+  <meta property="og:image" content="https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/img/pc-apex.jpg">
+  <meta property="og:url" content="https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/sklep.html">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Lora:wght@600;700&amp;display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ComputerStore",
     "name": "VoltPC – Sklep z gotowymi zestawami PC",
-    "url": "https://voltpc.pl/sklep.html",
-    "image": "https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&fit=crop&w=1200&q=80",
+    "url": "https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/sklep.html",
+    "image": "https://kapizambrowski-bit.github.io/RWD_KACPER_MATEUSZ_26/img/pc-apex.jpg",
     "description": "Katalog 12 gotowych, przetestowanych zestawów PC dla graczy, streamerów i profesjonalistów w sklepie VoltPC.",
     "telephone": "+48 22 418 72 90",
     "email": "kontakt@voltpc.pl",
@@ -66,13 +69,17 @@
             <li class="nav-item">
               <a class="nav-link" href="kontakt.html">Kontakt</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="konto.html">Moje konto</a>
-            </li>
             <li class="nav-item ms-lg-2">
-              <a class="nav-link nav-cart-link" href="koszyk.html">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
-                <span>Koszyk (<span class="js-cart-count">0</span>)</span>
+              <a class="nav-link nav-icon-link" href="konto.html" aria-label="Moje konto">
+                <i class="bi bi-person" aria-hidden="true"></i>
+                <span class="d-lg-none">Moje konto</span>
+              </a>
+            </li>
+            <li class="nav-item ms-lg-1">
+              <a class="nav-link nav-cart-link" href="koszyk.html" aria-label="Koszyk">
+                <i class="bi bi-cart" aria-hidden="true"></i>
+                <span class="d-lg-none">Koszyk</span>
+                <span class="badge badge-cart-count js-cart-count">2</span>
               </a>
             </li>
           </ul>
@@ -247,16 +254,17 @@
               <a href="sklep.html" class="btn btn-primary-brand js-reset-filters">Przywróć wszystkie 12 zestawów</a>
             </div>
 
+            <h2 class="visually-hidden">Lista gotowych zestawów PC</h2>
             <div id="siatka-produktow" class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
               <!-- Zestaw 1 -->
               <div class="col js-product-col" data-category="gaming" data-cpu="amd" data-gpu="amd" data-ram="16" data-ssd="1" data-price="3499" data-order="1">
                 <article class="card product-card h-100">
-                  <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Budżetowy komputer gamingowy VoltPC Start RX 7600 XT w przewiewnej obudowie Midi Tower" width="800" height="500">
+                  <img src="img/pc-nova.jpg" class="card-img-top img-fluid" alt="Budżetowy komputer gamingowy VoltPC Start RX 7600 XT w przewiewnej obudowie Midi Tower" width="800" height="500">
                   <div class="card-body d-flex flex-column">
                     <div class="mb-2">
                       <span class="badge badge-secondary-brand">Gaming 1080p</span>
                     </div>
-                    <h2 class="h5 card-title">VoltPC Start RX 7600 XT</h2>
+                    <h3 class="h5 card-title">VoltPC Start RX 7600 XT</h3>
                     <ul class="spec-list">
                       <li><span class="spec-key">CPU</span><span class="spec-val">AMD Ryzen 5 7500F</span></li>
                       <li><span class="spec-key">GPU</span><span class="spec-val">Radeon RX 7600 XT 16 GB</span></li>
@@ -266,7 +274,7 @@
                     <div class="card-footer-cta">
                       <p class="price-tag mb-3">3 499 zł</p>
                       <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-start-7600xt" data-name="VoltPC Start RX 7600 XT" data-variant="Ryzen 5 7500F • RX 7600 XT 16 GB • 16 GB DDR5 • 1 TB NVMe" data-price="3499" data-image="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&amp;fit=crop&amp;w=240&amp;q=80" data-url="produkt.html">Do koszyka</button>
+                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-start-7600xt" data-name="VoltPC Start RX 7600 XT" data-variant="Ryzen 5 7500F • RX 7600 XT 16 GB • 16 GB DDR5 • 1 TB NVMe" data-price="3499" data-image="img/pc-nova.jpg" data-url="produkt.html">Do koszyka</button>
                         <a href="produkt.html" class="btn btn-outline-brand">Zobacz szczegóły</a>
                       </div>
                     </div>
@@ -277,12 +285,12 @@
               <!-- Zestaw 2 -->
               <div class="col js-product-col" data-category="gaming" data-cpu="intel" data-gpu="nvidia" data-ram="16" data-ssd="1" data-price="4199" data-order="2">
                 <article class="card product-card h-100">
-                  <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Komputer dla graczy VoltPC Pulse RTX 5060 z procesorem Intel Core Ultra 5" width="800" height="500">
+                  <img src="img/pc-pulse.jpg" class="card-img-top img-fluid" alt="Komputer dla graczy VoltPC Pulse RTX 5060 z procesorem Intel Core Ultra 5" width="800" height="500">
                   <div class="card-body d-flex flex-column">
                     <div class="mb-2">
                       <span class="badge badge-secondary-brand">Gaming 1080p</span>
                     </div>
-                    <h2 class="h5 card-title">VoltPC Pulse RTX 5060</h2>
+                    <h3 class="h5 card-title">VoltPC Pulse RTX 5060</h3>
                     <ul class="spec-list">
                       <li><span class="spec-key">CPU</span><span class="spec-val">Intel Core Ultra 5 245K</span></li>
                       <li><span class="spec-key">GPU</span><span class="spec-val">GeForce RTX 5060 8 GB</span></li>
@@ -292,7 +300,7 @@
                     <div class="card-footer-cta">
                       <p class="price-tag mb-3">4 199 zł</p>
                       <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-pulse-5060" data-name="VoltPC Pulse RTX 5060" data-variant="Core Ultra 5 245K • RTX 5060 8 GB • 16 GB DDR5 • 1 TB NVMe" data-price="4199" data-image="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&amp;fit=crop&amp;w=240&amp;q=80" data-url="produkt.html">Do koszyka</button>
+                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-pulse-5060" data-name="VoltPC Pulse RTX 5060" data-variant="Core Ultra 5 245K • RTX 5060 8 GB • 16 GB DDR5 • 1 TB NVMe" data-price="4199" data-image="img/pc-pulse.jpg" data-url="produkt.html">Do koszyka</button>
                         <a href="produkt.html" class="btn btn-outline-brand">Zobacz szczegóły</a>
                       </div>
                     </div>
@@ -303,12 +311,12 @@
               <!-- Zestaw 3 -->
               <div class="col js-product-col" data-category="gaming" data-cpu="amd" data-gpu="nvidia" data-ram="32" data-ssd="1" data-price="4899" data-order="3">
                 <article class="card product-card h-100">
-                  <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Zestaw komputerowy VoltPC Nova RTX 5060 Ti z pamięcią 32 GB DDR5" width="800" height="500">
+                  <img src="img/pc-5000.jpg" class="card-img-top img-fluid" alt="Zestaw komputerowy VoltPC Nova RTX 5060 Ti z pamięcią 32 GB DDR5" width="800" height="500">
                   <div class="card-body d-flex flex-column">
                     <div class="mb-2">
-                      <span class="badge badge-cta">Hit do 5000 zł</span>
+                      <span class="badge badge-cta">Promocja • Do 5000 zł</span>
                     </div>
-                    <h2 class="h5 card-title">VoltPC Nova RTX 5060 Ti</h2>
+                    <h3 class="h5 card-title">VoltPC Nova RTX 5060 Ti</h3>
                     <ul class="spec-list">
                       <li><span class="spec-key">CPU</span><span class="spec-val">AMD Ryzen 5 7500F</span></li>
                       <li><span class="spec-key">GPU</span><span class="spec-val">GeForce RTX 5060 Ti 16 GB</span></li>
@@ -316,9 +324,12 @@
                       <li><span class="spec-key">SSD</span><span class="spec-val">1 TB NVMe PCIe 4.0</span></li>
                     </ul>
                     <div class="card-footer-cta">
-                      <p class="price-tag mb-3">4 899 zł</p>
+                      <div class="price-row mb-3">
+                        <span class="price-tag">4 899 zł</span>
+                        <del class="price-old">5 199 zł</del>
+                      </div>
                       <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-nova-5060ti" data-name="VoltPC Nova RTX 5060 Ti" data-variant="Ryzen 5 7500F • RTX 5060 Ti 16 GB • 32 GB DDR5 • 1 TB NVMe" data-price="4899" data-image="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&amp;fit=crop&amp;w=240&amp;q=80" data-url="produkt.html">Do koszyka</button>
+                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-nova-5060ti" data-name="VoltPC Nova RTX 5060 Ti" data-variant="Ryzen 5 7500F • RTX 5060 Ti 16 GB • 32 GB DDR5 • 1 TB NVMe" data-price="4899" data-image="img/pc-5000.jpg" data-url="produkt.html">Do koszyka</button>
                         <a href="produkt.html" class="btn btn-outline-brand">Zobacz szczegóły</a>
                       </div>
                     </div>
@@ -329,12 +340,12 @@
               <!-- Zestaw 4 -->
               <div class="col js-product-col" data-category="streaming" data-cpu="amd" data-gpu="amd" data-ram="32" data-ssd="2" data-price="5999" data-order="4">
                 <article class="card product-card h-100">
-                  <img src="https://images.unsplash.com/photo-1619597455322-4fbbd820250a?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Zestaw do streamingu VoltPC Stream Air RX 9070 na dwumonitorowym stanowisku" width="800" height="500">
+                  <img src="img/pc-titan.jpg" class="card-img-top img-fluid" alt="Zestaw do streamingu VoltPC Stream Air RX 9070 na dwumonitorowym stanowisku" width="800" height="500">
                   <div class="card-body d-flex flex-column">
                     <div class="mb-2">
                       <span class="badge badge-brand">Gaming &amp; Streaming</span>
                     </div>
-                    <h2 class="h5 card-title">VoltPC Stream Air RX 9070</h2>
+                    <h3 class="h5 card-title">VoltPC Stream Air RX 9070</h3>
                     <ul class="spec-list">
                       <li><span class="spec-key">CPU</span><span class="spec-val">AMD Ryzen 7 9700X</span></li>
                       <li><span class="spec-key">GPU</span><span class="spec-val">Radeon RX 9070 16 GB</span></li>
@@ -344,7 +355,7 @@
                     <div class="card-footer-cta">
                       <p class="price-tag mb-3">5 999 zł</p>
                       <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-stream-air-9070" data-name="VoltPC Stream Air RX 9070" data-variant="Ryzen 7 9700X • RX 9070 16 GB • 32 GB DDR5 • 2 TB NVMe" data-price="5999" data-image="https://images.unsplash.com/photo-1619597455322-4fbbd820250a?auto=format&amp;fit=crop&amp;w=240&amp;q=80" data-url="produkt.html">Do koszyka</button>
+                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-stream-air-9070" data-name="VoltPC Stream Air RX 9070" data-variant="Ryzen 7 9700X • RX 9070 16 GB • 32 GB DDR5 • 2 TB NVMe" data-price="5999" data-image="img/pc-titan.jpg" data-url="produkt.html">Do koszyka</button>
                         <a href="produkt.html" class="btn btn-outline-brand">Zobacz szczegóły</a>
                       </div>
                     </div>
@@ -355,12 +366,12 @@
               <!-- Zestaw 5 -->
               <div class="col js-product-col" data-category="gaming" data-cpu="intel" data-gpu="nvidia" data-ram="32" data-ssd="2" data-price="6799" data-order="5">
                 <article class="card product-card h-100">
-                  <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Komputer gamingowy VoltPC Core RTX 5070 z procesorem Intel Core Ultra 7" width="800" height="500">
+                  <img src="img/gpu-rtx.jpg" class="card-img-top img-fluid" alt="Komputer gamingowy VoltPC Core RTX 5070 z procesorem Intel Core Ultra 7" width="800" height="500">
                   <div class="card-body d-flex flex-column">
                     <div class="mb-2">
                       <span class="badge badge-secondary-brand">Gaming 1440p</span>
                     </div>
-                    <h2 class="h5 card-title">VoltPC Core Gaming RTX 5070</h2>
+                    <h3 class="h5 card-title">VoltPC Core Gaming RTX 5070</h3>
                     <ul class="spec-list">
                       <li><span class="spec-key">CPU</span><span class="spec-val">Intel Core Ultra 7 265K</span></li>
                       <li><span class="spec-key">GPU</span><span class="spec-val">GeForce RTX 5070 12 GB</span></li>
@@ -370,7 +381,7 @@
                     <div class="card-footer-cta">
                       <p class="price-tag mb-3">6 799 zł</p>
                       <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-core-5070" data-name="VoltPC Core Gaming RTX 5070" data-variant="Core Ultra 7 265K • RTX 5070 12 GB • 32 GB DDR5 • 2 TB NVMe" data-price="6799" data-image="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&amp;fit=crop&amp;w=240&amp;q=80" data-url="produkt.html">Do koszyka</button>
+                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-core-5070" data-name="VoltPC Core Gaming RTX 5070" data-variant="Core Ultra 7 265K • RTX 5070 12 GB • 32 GB DDR5 • 2 TB NVMe" data-price="6799" data-image="img/gpu-rtx.jpg" data-url="produkt.html">Do koszyka</button>
                         <a href="produkt.html" class="btn btn-outline-brand">Zobacz szczegóły</a>
                       </div>
                     </div>
@@ -381,12 +392,12 @@
               <!-- Zestaw 6 -->
               <div class="col js-product-col" data-category="gaming" data-cpu="amd" data-gpu="amd" data-ram="32" data-ssd="2" data-price="7499" data-order="6">
                 <article class="card product-card h-100">
-                  <img src="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Komputer gamingowy VoltPC Fury RX 9070 XT z chłodzeniem wodnym AIO" width="800" height="500">
+                  <img src="img/pc-apex.jpg" class="card-img-top img-fluid" alt="Komputer gamingowy VoltPC Fury RX 9070 XT z chłodzeniem wodnym AIO" width="800" height="500">
                   <div class="card-body d-flex flex-column">
                     <div class="mb-2">
-                      <span class="badge badge-secondary-brand">Gaming 1440p Ultra</span>
+                      <span class="badge badge-cta">Promocja • 1440p Ultra</span>
                     </div>
-                    <h2 class="h5 card-title">VoltPC Fury RX 9070 XT</h2>
+                    <h3 class="h5 card-title">VoltPC Fury RX 9070 XT</h3>
                     <ul class="spec-list">
                       <li><span class="spec-key">CPU</span><span class="spec-val">AMD Ryzen 7 9800X3D</span></li>
                       <li><span class="spec-key">GPU</span><span class="spec-val">Radeon RX 9070 XT 16 GB</span></li>
@@ -394,9 +405,12 @@
                       <li><span class="spec-key">SSD</span><span class="spec-val">2 TB NVMe PCIe 4.0</span></li>
                     </ul>
                     <div class="card-footer-cta">
-                      <p class="price-tag mb-3">7 499 zł</p>
+                      <div class="price-row mb-3">
+                        <span class="price-tag">7 499 zł</span>
+                        <del class="price-old">7 899 zł</del>
+                      </div>
                       <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-fury-9070xt" data-name="VoltPC Fury RX 9070 XT" data-variant="Ryzen 7 9800X3D • RX 9070 XT 16 GB • 32 GB DDR5 • 2 TB NVMe" data-price="7499" data-image="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=240&amp;q=80" data-url="produkt.html">Do koszyka</button>
+                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-fury-9070xt" data-name="VoltPC Fury RX 9070 XT" data-variant="Ryzen 7 9800X3D • RX 9070 XT 16 GB • 32 GB DDR5 • 2 TB NVMe" data-price="7499" data-image="img/pc-apex.jpg" data-url="produkt.html">Do koszyka</button>
                         <a href="produkt.html" class="btn btn-outline-brand">Zobacz szczegóły</a>
                       </div>
                     </div>
@@ -407,12 +421,12 @@
               <!-- Zestaw 7 -->
               <div class="col js-product-col" data-category="streaming" data-cpu="intel" data-gpu="nvidia" data-ram="32" data-ssd="2" data-price="7899" data-order="7">
                 <article class="card product-card h-100">
-                  <img src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Komputer dla streamerów VoltPC Stream Pro RTX 5070 Ti na biurku z akcesoriami" width="800" height="500">
+                  <img src="img/pc-studio.jpg" class="card-img-top img-fluid" alt="Komputer dla streamerów VoltPC Stream Pro RTX 5070 Ti na biurku z akcesoriami" width="800" height="500">
                   <div class="card-body d-flex flex-column">
                     <div class="mb-2">
                       <span class="badge badge-brand">Gaming &amp; Streaming</span>
                     </div>
-                    <h2 class="h5 card-title">VoltPC Stream Pro RTX 5070 Ti</h2>
+                    <h3 class="h5 card-title">VoltPC Stream Pro RTX 5070 Ti</h3>
                     <ul class="spec-list">
                       <li><span class="spec-key">CPU</span><span class="spec-val">Intel Core Ultra 7 265K</span></li>
                       <li><span class="spec-key">GPU</span><span class="spec-val">GeForce RTX 5070 Ti 16 GB</span></li>
@@ -422,7 +436,7 @@
                     <div class="card-footer-cta">
                       <p class="price-tag mb-3">7 899 zł</p>
                       <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-stream-pro-5070ti" data-name="VoltPC Stream Pro RTX 5070 Ti" data-variant="Core Ultra 7 265K • RTX 5070 Ti 16 GB • 32 GB DDR5 • 2 TB NVMe" data-price="7899" data-image="https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&amp;fit=crop&amp;w=240&amp;q=80" data-url="produkt.html">Do koszyka</button>
+                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-stream-pro-5070ti" data-name="VoltPC Stream Pro RTX 5070 Ti" data-variant="Core Ultra 7 265K • RTX 5070 Ti 16 GB • 32 GB DDR5 • 2 TB NVMe" data-price="7899" data-image="img/pc-studio.jpg" data-url="produkt.html">Do koszyka</button>
                         <a href="produkt.html" class="btn btn-outline-brand">Zobacz szczegóły</a>
                       </div>
                     </div>
@@ -433,12 +447,12 @@
               <!-- Zestaw 8 -->
               <div class="col js-product-col" data-category="gaming" data-cpu="amd" data-gpu="nvidia" data-ram="32" data-ssd="2" data-price="8499" data-order="8">
                 <article class="card product-card h-100">
-                  <img src="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Bestsellerowy komputer gamingowy VoltPC Apex RTX 5070 Ti z Ryzen 7 9800X3D" width="800" height="500">
+                  <img src="img/pc-apex.jpg" class="card-img-top img-fluid" alt="Bestsellerowy komputer gamingowy VoltPC Apex RTX 5070 Ti z Ryzen 7 9800X3D" width="800" height="500">
                   <div class="card-body d-flex flex-column">
                     <div class="mb-2">
-                      <span class="badge badge-cta">Bestseller 1440p / 4K</span>
+                      <span class="badge badge-cta">Promocja • Bestseller</span>
                     </div>
-                    <h2 class="h5 card-title">VoltPC Apex RTX 5070 Ti</h2>
+                    <h3 class="h5 card-title">VoltPC Apex RTX 5070 Ti</h3>
                     <ul class="spec-list">
                       <li><span class="spec-key">CPU</span><span class="spec-val">AMD Ryzen 7 9800X3D</span></li>
                       <li><span class="spec-key">GPU</span><span class="spec-val">GeForce RTX 5070 Ti 16 GB</span></li>
@@ -446,9 +460,12 @@
                       <li><span class="spec-key">SSD</span><span class="spec-val">2 TB NVMe PCIe 4.0</span></li>
                     </ul>
                     <div class="card-footer-cta">
-                      <p class="price-tag mb-3">8 499 zł</p>
+                      <div class="price-row mb-3">
+                        <span class="price-tag">8 499 zł</span>
+                        <del class="price-old">8 999 zł</del>
+                      </div>
                       <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-apex-5070ti" data-name="VoltPC Apex RTX 5070 Ti" data-variant="Ryzen 7 9800X3D • RTX 5070 Ti 16 GB • 32 GB DDR5 • 2 TB NVMe" data-price="8499" data-image="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=240&amp;q=80" data-url="produkt.html">Do koszyka</button>
+                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-apex-5070ti" data-name="VoltPC Apex RTX 5070 Ti" data-variant="Ryzen 7 9800X3D • RTX 5070 Ti 16 GB • 32 GB DDR5 • 2 TB NVMe" data-price="8499" data-image="img/pc-apex.jpg" data-url="produkt.html">Do koszyka</button>
                         <a href="produkt.html" class="btn btn-outline-brand">Zobacz szczegóły</a>
                       </div>
                     </div>
@@ -459,12 +476,12 @@
               <!-- Zestaw 9 -->
               <div class="col js-product-col" data-category="praca" data-cpu="intel" data-gpu="nvidia" data-ram="64" data-ssd="2" data-price="9299" data-order="9">
                 <article class="card product-card h-100">
-                  <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Stacja robocza VoltPC Creator CAD Ultra do projektowania 3D i obliczeń" width="800" height="500">
+                  <img src="img/hardware-mobo.jpg" class="card-img-top img-fluid" alt="Stacja robocza VoltPC Creator CAD Ultra do projektowania 3D i obliczeń" width="800" height="500">
                   <div class="card-body d-flex flex-column">
                     <div class="mb-2">
                       <span class="badge badge-secondary-brand">Stacja robocza PRO</span>
                     </div>
-                    <h2 class="h5 card-title">VoltPC Creator CAD Ultra</h2>
+                    <h3 class="h5 card-title">VoltPC Creator CAD Ultra</h3>
                     <ul class="spec-list">
                       <li><span class="spec-key">CPU</span><span class="spec-val">Intel Core Ultra 7 265K</span></li>
                       <li><span class="spec-key">GPU</span><span class="spec-val">GeForce RTX 5070 Ti 16 GB</span></li>
@@ -474,7 +491,7 @@
                     <div class="card-footer-cta">
                       <p class="price-tag mb-3">9 299 zł</p>
                       <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-creator-cad" data-name="VoltPC Creator CAD Ultra" data-variant="Core Ultra 7 265K • RTX 5070 Ti 16 GB • 64 GB DDR5 • 2 TB NVMe" data-price="9299" data-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=240&amp;q=80" data-url="produkt.html">Do koszyka</button>
+                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-creator-cad" data-name="VoltPC Creator CAD Ultra" data-variant="Core Ultra 7 265K • RTX 5070 Ti 16 GB • 64 GB DDR5 • 2 TB NVMe" data-price="9299" data-image="img/hardware-mobo.jpg" data-url="produkt.html">Do koszyka</button>
                         <a href="produkt.html" class="btn btn-outline-brand">Zobacz szczegóły</a>
                       </div>
                     </div>
@@ -485,12 +502,12 @@
               <!-- Zestaw 10 -->
               <div class="col js-product-col" data-category="praca" data-cpu="amd" data-gpu="nvidia" data-ram="64" data-ssd="4" data-price="10999" data-order="10">
                 <article class="card product-card h-100">
-                  <img src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Stacja robocza VoltPC Studio Work Pro z procesorem Ryzen 9 9950X i dyskiem 4 TB" width="800" height="500">
+                  <img src="img/pc-studio.jpg" class="card-img-top img-fluid" alt="Stacja robocza VoltPC Studio Work Pro z procesorem Ryzen 9 9950X i dyskiem 4 TB" width="800" height="500">
                   <div class="card-body d-flex flex-column">
                     <div class="mb-2">
                       <span class="badge badge-secondary-brand">Stacja robocza PRO</span>
                     </div>
-                    <h2 class="h5 card-title">VoltPC Studio Work Pro</h2>
+                    <h3 class="h5 card-title">VoltPC Studio Work Pro</h3>
                     <ul class="spec-list">
                       <li><span class="spec-key">CPU</span><span class="spec-val">AMD Ryzen 9 9950X</span></li>
                       <li><span class="spec-key">GPU</span><span class="spec-val">GeForce RTX 5070 Ti 16 GB</span></li>
@@ -500,7 +517,7 @@
                     <div class="card-footer-cta">
                       <p class="price-tag mb-3">10 999 zł</p>
                       <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-studio-pro" data-name="VoltPC Studio Work Pro" data-variant="Ryzen 9 9950X • RTX 5070 Ti 16 GB • 64 GB DDR5 • 4 TB NVMe" data-price="10999" data-image="https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&amp;fit=crop&amp;w=240&amp;q=80" data-url="produkt.html">Do koszyka</button>
+                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-studio-pro" data-name="VoltPC Studio Work Pro" data-variant="Ryzen 9 9950X • RTX 5070 Ti 16 GB • 64 GB DDR5 • 4 TB NVMe" data-price="10999" data-image="img/pc-studio.jpg" data-url="produkt.html">Do koszyka</button>
                         <a href="produkt.html" class="btn btn-outline-brand">Zobacz szczegóły</a>
                       </div>
                     </div>
@@ -511,12 +528,12 @@
               <!-- Zestaw 11 -->
               <div class="col js-product-col" data-category="streaming" data-cpu="amd" data-gpu="nvidia" data-ram="64" data-ssd="2" data-price="12499" data-order="11">
                 <article class="card product-card h-100">
-                  <img src="https://images.unsplash.com/photo-1619597455322-4fbbd820250a?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Flagowy komputer 4K VoltPC Titan RTX 5080 do grania i transmisji na żywo" width="800" height="500">
+                  <img src="img/pc-titan.jpg" class="card-img-top img-fluid" alt="Flagowy komputer 4K VoltPC Titan RTX 5080 do grania i transmisji na żywo" width="800" height="500">
                   <div class="card-body d-flex flex-column">
                     <div class="mb-2">
                       <span class="badge badge-brand">Gaming 4K &amp; Streaming</span>
                     </div>
-                    <h2 class="h5 card-title">VoltPC Titan RTX 5080</h2>
+                    <h3 class="h5 card-title">VoltPC Titan RTX 5080</h3>
                     <ul class="spec-list">
                       <li><span class="spec-key">CPU</span><span class="spec-val">AMD Ryzen 7 9800X3D</span></li>
                       <li><span class="spec-key">GPU</span><span class="spec-val">GeForce RTX 5080 16 GB</span></li>
@@ -526,7 +543,7 @@
                     <div class="card-footer-cta">
                       <p class="price-tag mb-3">12 499 zł</p>
                       <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-titan-5080" data-name="VoltPC Titan RTX 5080" data-variant="Ryzen 7 9800X3D • RTX 5080 16 GB • 64 GB DDR5 • 2 TB NVMe" data-price="12499" data-image="https://images.unsplash.com/photo-1619597455322-4fbbd820250a?auto=format&amp;fit=crop&amp;w=240&amp;q=80" data-url="produkt.html">Do koszyka</button>
+                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-titan-5080" data-name="VoltPC Titan RTX 5080" data-variant="Ryzen 7 9800X3D • RTX 5080 16 GB • 64 GB DDR5 • 2 TB NVMe" data-price="12499" data-image="img/pc-titan.jpg" data-url="produkt.html">Do koszyka</button>
                         <a href="produkt.html" class="btn btn-outline-brand">Zobacz szczegóły</a>
                       </div>
                     </div>
@@ -537,12 +554,12 @@
               <!-- Zestaw 12 -->
               <div class="col js-product-col" data-category="praca" data-cpu="intel" data-gpu="nvidia" data-ram="64" data-ssd="4" data-price="15999" data-order="12">
                 <article class="card product-card h-100">
-                  <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Najmocniejsza stacja robocza VoltPC Render Master 5090 do AI i postprodukcji 8K" width="800" height="500">
+                  <img src="img/cpu-closeup.jpg" class="card-img-top img-fluid" alt="Najmocniejsza stacja robocza VoltPC Render Master 5090 do AI i postprodukcji 8K" width="800" height="500">
                   <div class="card-body d-flex flex-column">
                     <div class="mb-2">
                       <span class="badge badge-cta">Flagowiec AI / 8K</span>
                     </div>
-                    <h2 class="h5 card-title">VoltPC Render Master 5090</h2>
+                    <h3 class="h5 card-title">VoltPC Render Master 5090</h3>
                     <ul class="spec-list">
                       <li><span class="spec-key">CPU</span><span class="spec-val">Intel Core Ultra 9 285K</span></li>
                       <li><span class="spec-key">GPU</span><span class="spec-val">GeForce RTX 5090 32 GB</span></li>
@@ -552,7 +569,7 @@
                     <div class="card-footer-cta">
                       <p class="price-tag mb-3">15 999 zł</p>
                       <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-render-5090" data-name="VoltPC Render Master 5090" data-variant="Core Ultra 9 285K • RTX 5090 32 GB • 64 GB DDR5 • 4 TB NVMe" data-price="15999" data-image="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&amp;fit=crop&amp;w=240&amp;q=80" data-url="produkt.html">Do koszyka</button>
+                        <button type="button" class="btn btn-cta js-add-cart" data-id="voltpc-render-5090" data-name="VoltPC Render Master 5090" data-variant="Core Ultra 9 285K • RTX 5090 32 GB • 64 GB DDR5 • 4 TB NVMe" data-price="15999" data-image="img/cpu-closeup.jpg" data-url="produkt.html">Do koszyka</button>
                         <a href="produkt.html" class="btn btn-outline-brand">Zobacz szczegóły</a>
                       </div>
                     </div>
@@ -560,6 +577,23 @@
                 </article>
               </div>
             </div>
+
+            <nav id="paginacja-sklepu" class="mt-4" aria-label="Paginacja katalogu zestawów PC">
+              <ul class="pagination justify-content-center mb-0">
+                <li class="page-item disabled" id="shop-page-prev">
+                  <a class="page-link js-shop-page" href="sklep.html#katalog-produktow" data-page="1" aria-disabled="true" tabindex="-1">&laquo; Poprzednia</a>
+                </li>
+                <li class="page-item active" id="shop-page-item-1" aria-current="page">
+                  <a class="page-link js-shop-page" href="sklep.html#katalog-produktow" data-page="1">1</a>
+                </li>
+                <li class="page-item" id="shop-page-item-2">
+                  <a class="page-link js-shop-page" href="sklep.html#katalog-produktow" data-page="2">2</a>
+                </li>
+                <li class="page-item" id="shop-page-next">
+                  <a class="page-link js-shop-page" href="sklep.html#katalog-produktow" data-page="2">Następna &raquo;</a>
+                </li>
+              </ul>
+            </nav>
           </div>
         </div>
       </div>
