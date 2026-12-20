@@ -98,7 +98,7 @@
         <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
           <div>
             <span class="section-eyebrow">Oferta VoltPC</span>
-            <h1 class="mb-1">Gotowe zestawy PC testowane w pracowni</h1>
+            <h1 class="mb-1">Katalog gotowych zestawów PC VoltPC</h1>
             <p class="text-muted-brand mb-0">Każdy komputer dostarczamy złożony, zaktualizowany, po 24-godzinnych testach OCCT i z 3-letnią gwarancją Door-to-Door.</p>
           </div>
           <a href="index.html#konfigurator" class="btn btn-cta">Skompletuj własny PC</a>
@@ -115,9 +115,9 @@
               </button>
             </div>
             <div class="collapse d-lg-block" id="panelFiltrow">
-              <div class="card p-3 p-md-4">
+              <div class="card shop-filter-card p-3 p-md-4">
                 <h2 class="h5 mb-3">Filtruj zestawy PC</h2>
-                <form id="formularz-filtrow" action="sklep.html#katalog-produktow" method="get">
+                <form id="formularz-filtrow" class="shop-filter-form" action="sklep.html#katalog-produktow" method="get">
                   <fieldset class="filter-fieldset">
                     <legend class="h6 mb-2">Przeznaczenie</legend>
                     <div class="form-check mb-2">
@@ -223,13 +223,13 @@
 
           <!-- Katalog 12 gotowych zestawów PC -->
           <div class="col-12 col-lg-9">
-            <div class="card p-3 mb-4">
+            <div class="card shop-toolbar p-3 mb-4">
               <div class="row g-3 align-items-center justify-content-between">
                 <div class="col-12 col-sm-6">
                   <p class="mb-0 fw-semibold" id="liczba-produktow" aria-live="polite">Wyświetlono 12 z 12 zestawów PC</p>
                 </div>
                 <div class="col-12 col-sm-6 col-md-5">
-                  <form action="sklep.html#katalog-produktow" method="get" class="d-flex align-items-center gap-2">
+                  <form action="sklep.html#katalog-produktow" method="get" class="shop-sort-form d-flex align-items-center gap-2">
                     <label for="sortowanie" class="form-label mb-0 text-nowrap small">Sortuj:</label>
                     <select id="sortowanie" name="sort" class="form-select">
                       <option value="polecane" selected>Polecane przez VoltPC</option>

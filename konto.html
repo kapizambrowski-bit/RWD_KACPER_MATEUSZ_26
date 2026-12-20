@@ -106,7 +106,7 @@
             <div class="list-group mb-4" id="menu-konta">
               <a href="#ostatnie-zamowienia" class="list-group-item list-group-item-action active js-account-nav" aria-current="true">
                 <span>Zamówienia</span>
-                <span class="badge badge-cta">4</span>
+                <span class="badge badge-cta" id="konto-licznik-zamowien">4</span>
               </a>
               <a href="#zapisane-konfiguracje" class="list-group-item list-group-item-action js-account-nav">
                 <span>Zapisane konfiguracje PC</span>
@@ -132,19 +132,19 @@
             <!-- Szybkie podsumowanie -->
             <div class="row g-3 mb-4">
               <div class="col-12 col-sm-4">
-                <div class="card p-3 h-100">
+                <div class="card account-stat-card p-3 h-100">
                   <p class="small text-muted-brand mb-1">Aktywne zamówienia</p>
-                  <p class="h3 mb-0">1 w testach OCCT</p>
+                  <p class="h3 mb-0" id="konto-aktywne-liczba">1 w testach OCCT</p>
                 </div>
               </div>
               <div class="col-12 col-sm-4">
-                <div class="card p-3 h-100">
+                <div class="card account-stat-card p-3 h-100">
                   <p class="small text-muted-brand mb-1">Zapisane zestawy PC</p>
                   <p class="h3 mb-0">2 konfiguracje</p>
                 </div>
               </div>
               <div class="col-12 col-sm-4">
-                <div class="card p-3 h-100">
+                <div class="card account-stat-card p-3 h-100">
                   <p class="small text-muted-brand mb-1">Aktywna gwarancja</p>
                   <p class="h3 mb-0">do 11.2029</p>
                 </div>
@@ -154,6 +154,7 @@
             <!-- Tabela ostatnich zamówień -->
             <section id="ostatnie-zamowienia" class="mb-5">
               <h2 class="h4 mb-3">Ostatnie zamówienia</h2>
+              <div id="komunikat-nowe-zamowienie" class="status-banner d-none mb-3" role="status" aria-live="polite"></div>
               <div class="card overflow-hidden">
                 <div class="table-responsive">
                   <table class="table table-brand table-striped">
@@ -167,7 +168,7 @@
                         <th scope="col">Szczegóły</th>
                       </tr>
                     </thead>
-                    <tbody>
+                    <tbody id="konto-zamowienia-wiersze">
                       <tr>
                         <th scope="row">#VPC-2026-4812</th>
                         <td>20.11.2026</td>
@@ -215,7 +216,7 @@
               <div class="row g-3">
                 <div class="col-12 col-md-6">
                   <article class="card p-4 h-100 d-flex flex-column">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                       <span class="badge badge-secondary-brand">Gaming 1440p</span>
                       <span class="small text-muted-brand">Zapisano: 12.11.2026</span>
                     </div>
@@ -234,7 +235,7 @@
                 </div>
                 <div class="col-12 col-md-6">
                   <article class="card p-4 h-100 d-flex flex-column">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                       <span class="badge badge-brand">Montaż wideo 4K</span>
                       <span class="small text-muted-brand">Zapisano: 28.10.2026</span>
                     </div>
@@ -326,11 +327,11 @@
                       <input type="text" id="edytuj-ulica" name="ulica" class="form-control" value="ul. Mokotowska 48/12" required>
                     </div>
                     <div class="row g-2 mb-3">
-                      <div class="col-5">
+                      <div class="col-12 col-sm-5">
                         <label for="edytuj-kod" class="form-label">Kod pocztowy</label>
                         <input type="text" id="edytuj-kod" name="kod_pocztowy" class="form-control" value="00-543" required>
                       </div>
-                      <div class="col-7">
+                      <div class="col-12 col-sm-7">
                         <label for="edytuj-miasto" class="form-label">Miasto</label>
                         <input type="text" id="edytuj-miasto" name="miasto" class="form-control" value="Warszawa" required>
                       </div>

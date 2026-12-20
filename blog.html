@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Poradniki sprzętowe i blog o składaniu PC | VoltPC</title>
-  <meta name="description" content="12 praktycznych poradników o wyborze komputera do gier i pracy: zestawy PC do 5000 zł, porównania RTX vs Radeon, dobór zasilacza ATX 3.1 i testy chłodzeń.">
+  <meta name="description" content="16 praktycznych poradników o wyborze komputera do gier i pracy: zestawy PC do 5000 zł, porównania RTX vs Radeon, dobór zasilacza ATX 3.1 i testy chłodzeń.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
   <meta property="og:site_name" content="VoltPC">
@@ -96,20 +96,21 @@
       <div class="container">
         <div class="mb-4">
           <span class="section-eyebrow">Baza wiedzy VoltPC</span>
-          <h1 class="mb-1">Poradniki sprzętowe i blog</h1>
+          <h1 class="mb-1">Poradniki sprzętowe i blog VoltPC</h1>
           <p class="text-muted-brand mb-0">Rzetelne artykuły tworzone na podstawie codziennych pomiarów i doświadczeń z naszej montażowni komputerowej.</p>
         </div>
 
         <div class="row g-4 align-items-start">
-          <!-- Lista 12 artykułów (6 na stronę) -->
+          <!-- Lista 16 artykułów (6 na stronę -> 3 strony paginacji) -->
           <div class="col-12 col-lg-8">
+            <h2 class="visually-hidden">Lista artykułów i poradników</h2>
             <div class="card p-3 mb-4 d-flex flex-sm-row justify-content-between align-items-sm-center gap-2">
-              <p class="mb-0 fw-semibold" id="blog-liczba-wynikow" aria-live="polite">Wyświetlono 1–6 z 12 artykułów</p>
+              <p class="mb-0 fw-semibold" id="blog-liczba-wynikow" aria-live="polite">Wyświetlono 1–6 z 16 artykułów</p>
               <span class="small text-muted-brand" id="blog-aktywna-kategoria">Kategoria: Wszystkie artykuły</span>
             </div>
 
             <div id="brak-wynikow-blog" class="empty-state-box d-none mb-4">
-              <h2 class="h4 mb-2">Nie znaleziono pasujących artykułów</h2>
+              <h3 class="h4 mb-2">Nie znaleziono pasujących artykułów</h3>
               <p class="text-muted-brand mb-3">Zmień wyszukiwane hasło lub wróć do pełnej listy poradników sprzętowych.</p>
               <button type="button" id="reset-blog-filtr" class="btn btn-primary-brand">Pokaż wszystkie artykuły</button>
             </div>
@@ -120,13 +121,13 @@
                 <article class="card blog-card h-100">
                   <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Stanowisko komputerowe z monitorem i zestawem PC za 5000 złotych" width="800" height="500">
                   <div class="card-body d-flex flex-column">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                       <span class="badge badge-cta">Polecane zestawy</span>
                       <time class="small text-muted-brand" datetime="2026-10-18">18.10.2026</time>
                     </div>
-                    <h2 class="h5 card-title">Jaki komputer do 5000 zł w 2026 roku? Przegląd najlepszych konfiguracji</h2>
+                    <h3 class="h5 card-title">Jaki komputer do 5000 zł w 2026 roku? Przegląd najlepszych konfiguracji</h3>
                     <p class="card-text small text-muted-brand">Analizujemy dobór procesora AM5, karty z 16 GB VRAM oraz szybkiego dysku NVMe bez kompromisów na zasilaczu.</p>
-                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj artykuł</a>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
                   </div>
                 </article>
               </div>
@@ -136,13 +137,13 @@
                 <article class="card blog-card h-100">
                   <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Porównanie układów kart graficznych NVIDIA GeForce RTX oraz AMD Radeon" width="800" height="500">
                   <div class="card-body d-flex flex-column">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                       <span class="badge badge-secondary-brand">Karty graficzne</span>
                       <time class="small text-muted-brand" datetime="2026-10-11">11.10.2026</time>
                     </div>
-                    <h2 class="h5 card-title">RTX vs Radeon – co wybrać do monitora 1440p 165 Hz?</h2>
+                    <h3 class="h5 card-title">RTX vs Radeon – co wybrać do monitora 1440p 165 Hz?</h3>
                     <p class="card-text small text-muted-brand">Zestawiamy RTX 5070 Ti oraz Radeon RX 9070 XT w grach z Ray Tracingiem, pracy z wideo i poborze mocy.</p>
-                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj artykuł</a>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
                   </div>
                 </article>
               </div>
@@ -152,13 +153,13 @@
                 <article class="card blog-card h-100">
                   <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Sekcja zasilania płyty głównej i komponenty elektroniczne komputera" width="800" height="500">
                   <div class="card-body d-flex flex-column">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                       <span class="badge badge-soft">Zasilanie i chłodzenie</span>
                       <time class="small text-muted-brand" datetime="2026-10-04">04.10.2026</time>
                     </div>
-                    <h2 class="h5 card-title">Jak dobrać zasilacz ATX 3.1 do zestawu PC?</h2>
+                    <h3 class="h5 card-title">Jak dobrać zasilacz ATX 3.1 do zestawu PC?</h3>
                     <p class="card-text small text-muted-brand">Tłumaczymy standard 12V-2x6, sprawność 80 Plus Gold oraz jak uniknąć skoków obciążenia na mocnych kartach.</p>
-                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj artykuł</a>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
                   </div>
                 </article>
               </div>
@@ -168,13 +169,13 @@
                 <article class="card blog-card h-100">
                   <img src="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Układ chłodzenia cieczą AIO 360 mm zamontowany wewnątrz obudowy PC" width="800" height="500">
                   <div class="card-body d-flex flex-column">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                       <span class="badge badge-soft">Zasilanie i chłodzenie</span>
                       <time class="small text-muted-brand" datetime="2026-09-25">25.09.2026</time>
                     </div>
-                    <h2 class="h5 card-title">Chłodzenie powietrzne czy AIO 360 mm? Testy głośności</h2>
+                    <h3 class="h5 card-title">Chłodzenie powietrzne czy AIO 360 mm? Testy głośności</h3>
                     <p class="card-text small text-muted-brand">Mierzymy temperatury i hałas w decybelach na procesorach Ryzen 7 9800X3D i Ryzen 9 9950X.</p>
-                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj artykuł</a>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
                   </div>
                 </article>
               </div>
@@ -184,13 +185,13 @@
                 <article class="card blog-card h-100">
                   <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Procesor oraz pamięci DDR5 zainstalowane na platformie testowej" width="800" height="500">
                   <div class="card-body d-flex flex-column">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                       <span class="badge badge-soft">Procesory i RAM</span>
                       <time class="small text-muted-brand" datetime="2026-09-14">14.09.2026</time>
                     </div>
-                    <h2 class="h5 card-title">DDR5 6000 MHz CL30 – dlaczego ten parametr ma znaczenie?</h2>
+                    <h3 class="h5 card-title">DDR5 6000 MHz CL30 – dlaczego ten parametr ma znaczenie?</h3>
                     <p class="card-text small text-muted-brand">Sprawdzamy wpływ opóźnień pamięci RAM i profili EXPO na stabilność klatek 1% Low w najnowszych grach.</p>
-                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj artykuł</a>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
                   </div>
                 </article>
               </div>
@@ -200,13 +201,13 @@
                 <article class="card blog-card h-100">
                   <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Gotowy komputer PC przygotowany do testów stabilności przed pakowaniem" width="800" height="500">
                   <div class="card-body d-flex flex-column">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                       <span class="badge badge-brand">Z pracowni VoltPC</span>
                       <time class="small text-muted-brand" datetime="2026-09-02">02.09.2026</time>
                     </div>
-                    <h2 class="h5 card-title">Jak testujemy i pakujemy zestawy PC przed wysyłką kurierem?</h2>
+                    <h3 class="h5 card-title">Jak testujemy i pakujemy zestawy PC przed wysyłką kurierem?</h3>
                     <p class="card-text small text-muted-brand">Zaglądamy za kulisy naszej warszawskiej montażowni: od cable managementu po piankę Instapak.</p>
-                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj artykuł</a>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
                   </div>
                 </article>
               </div>
@@ -216,13 +217,13 @@
                 <article class="card blog-card h-100">
                   <img src="https://images.unsplash.com/photo-1619597455322-4fbbd820250a?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Stanowisko gracza z monitorem 4K oraz wydajnym zestawem komputerowym" width="800" height="500">
                   <div class="card-body d-flex flex-column">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                       <span class="badge badge-cta">Polecane zestawy</span>
                       <time class="small text-muted-brand" datetime="2026-08-21">21.08.2026</time>
                     </div>
-                    <h2 class="h5 card-title">Komputer do 1440p czy 4K? Ile naprawdę warto wydać na zestaw PC</h2>
+                    <h3 class="h5 card-title">Komputer do 1440p czy 4K? Ile naprawdę warto wydać na zestaw PC</h3>
                     <p class="card-text small text-muted-brand">Porównujemy opłacalność zestawów za 6000 zł, 8500 zł i 12 000 zł pod kątem liczby klatek na sekundę.</p>
-                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj artykuł</a>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
                   </div>
                 </article>
               </div>
@@ -232,13 +233,13 @@
                 <article class="card blog-card h-100">
                   <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Rozgrywka turniejowa w nowoczesnej grze testującej zużycie pamięci VRAM" width="800" height="500">
                   <div class="card-body d-flex flex-column">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                       <span class="badge badge-secondary-brand">Karty graficzne</span>
                       <time class="small text-muted-brand" datetime="2026-08-10">10.08.2026</time>
                     </div>
-                    <h2 class="h5 card-title">Ile pamięci VRAM potrzebują gry w 2026 roku? Test 8 GB vs 16 GB</h2>
+                    <h3 class="h5 card-title">Ile pamięci VRAM potrzebują gry w 2026 roku? Test 8 GB vs 16 GB</h3>
                     <p class="card-text small text-muted-brand">Pokazujemy na wykresach, gdzie kończy się 8 GB VRAM i dlaczego w nowszych tytułach 16 GB daje przewagę.</p>
-                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj artykuł</a>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
                   </div>
                 </article>
               </div>
@@ -248,13 +249,13 @@
                 <article class="card blog-card h-100">
                   <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Zbliżenie na procesory AMD Ryzen 7 9800X3D i Intel Core Ultra 7 podczas testu" width="800" height="500">
                   <div class="card-body d-flex flex-column">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                       <span class="badge badge-soft">Procesory i RAM</span>
                       <time class="small text-muted-brand" datetime="2026-07-29">29.07.2026</time>
                     </div>
-                    <h2 class="h5 card-title">Ryzen 7 9800X3D vs Intel Core Ultra 7 265K – test w grach i pracy</h2>
+                    <h3 class="h5 card-title">Ryzen 7 9800X3D vs Intel Core Ultra 7 265K – test w grach i pracy</h3>
                     <p class="card-text small text-muted-brand">Kiedy wygrywa pamięć 3D V-Cache, a kiedy 20 rdzeni w renderowaniu wideo i kompilacji projektów?</p>
-                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj artykuł</a>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
                   </div>
                 </article>
               </div>
@@ -264,13 +265,13 @@
                 <article class="card blog-card h-100">
                   <img src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Biurko twórcy z wydajną stacją roboczą do montażu filmów 4K i Blender" width="800" height="500">
                   <div class="card-body d-flex flex-column">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                       <span class="badge badge-cta">Polecane zestawy</span>
                       <time class="small text-muted-brand" datetime="2026-07-12">12.07.2026</time>
                     </div>
-                    <h2 class="h5 card-title">Stacja robocza do montażu wideo 4K i Blender – rekomendacje podzespołów</h2>
+                    <h3 class="h5 card-title">Stacja robocza do montażu wideo 4K i Blender – rekomendacje podzespołów</h3>
                     <p class="card-text small text-muted-brand">Jak dobrać konfigurację z 64 GB RAM i dwoma dyskami NVMe do płynnej pracy w DaVinci Resolve i Blenderze.</p>
-                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj artykuł</a>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
                   </div>
                 </article>
               </div>
@@ -280,13 +281,13 @@
                 <article class="card blog-card h-100">
                   <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Karta graficzna najnowszej generacji testowana z technologiami DLSS 4 i FSR 4" width="800" height="500">
                   <div class="card-body d-flex flex-column">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                       <span class="badge badge-secondary-brand">Karty graficzne</span>
                       <time class="small text-muted-brand" datetime="2026-07-01">01.07.2026</time>
                     </div>
-                    <h2 class="h5 card-title">DLSS 4 i FSR 4 w praktyce – jakość obrazu i realny zysk FPS</h2>
+                    <h3 class="h5 card-title">DLSS 4 i FSR 4 w praktyce – jakość obrazu i realny zysk FPS</h3>
                     <p class="card-text small text-muted-brand">Sprawdzamy ostrość detali w ruchu, opóźnienia systemowe i realne przyspieszenie w najnowszych produkcjach AAA.</p>
-                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj artykuł</a>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
                   </div>
                 </article>
               </div>
@@ -296,36 +297,106 @@
                 <article class="card blog-card h-100">
                   <img src="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Uporządkowane okablowanie i wentylatory obudowy zwiększające przepływ powietrza" width="800" height="500">
                   <div class="card-body d-flex flex-column">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                       <span class="badge badge-brand">Z pracowni VoltPC</span>
                       <time class="small text-muted-brand" datetime="2026-06-18">18.06.2026</time>
                     </div>
-                    <h2 class="h5 card-title">Cable management i przepływ powietrza – jak obniżamy temperatury o 8&deg;C</h2>
+                    <h3 class="h5 card-title">Cable management i przepływ powietrza – jak obniżamy temperatury o 8&deg;C</h3>
                     <p class="card-text small text-muted-brand">Prezentujemy zasady ustawiania ciśnienia dodatniego w obudowie oraz kalibracji krzywych wentylatorów PWM.</p>
-                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj artykuł</a>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Wpis 13 (Strona 3) -->
+              <div class="col js-blog-col" data-category="zestawy">
+                <article class="card blog-card h-100">
+                  <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Kompaktowa obudowa komputerowa postawiona na nowoczesnym biurku gracza" width="800" height="500">
+                  <div class="card-body d-flex flex-column">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                      <span class="badge badge-cta">Polecane zestawy</span>
+                      <time class="small text-muted-brand" datetime="2026-06-05">05.06.2026</time>
+                    </div>
+                    <h3 class="h5 card-title">Mini-ITX czy Midi Tower? Jaki format obudowy wybrać na biurko</h3>
+                    <p class="card-text small text-muted-brand">Analizujemy kompromisy między rozmiarami obudowy, długością kart graficznych a temperaturami pracy pod obciążeniem.</p>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Wpis 14 (Strona 3) -->
+              <div class="col js-blog-col" data-category="cpu-ram">
+                <article class="card blog-card h-100">
+                  <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Płyta główna ze slotami M.2 NVMe PCIe 4.0 i PCIe 5.0 do szybkich dysków SSD" width="800" height="500">
+                  <div class="card-body d-flex flex-column">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                      <span class="badge badge-soft">Procesory i RAM</span>
+                      <time class="small text-muted-brand" datetime="2026-05-24">24.05.2026</time>
+                    </div>
+                    <h3 class="h5 card-title">Dysk SSD PCIe 4.0 czy PCIe 5.0? Realny czas ładowania gier i projektów</h3>
+                    <p class="card-text small text-muted-brand">Mierzymy różnice w DirectStorage, eksporcie materiałów 4K oraz temperaturach kontrolerów pod radiatorem płyty głównej.</p>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Wpis 15 (Strona 3) -->
+              <div class="col js-blog-col" data-category="zasilanie">
+                <article class="card blog-card h-100">
+                  <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Karta graficzna podczas testów obniżania napięcia i pomiaru poboru mocy" width="800" height="500">
+                  <div class="card-body d-flex flex-column">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                      <span class="badge badge-soft">Zasilanie i chłodzenie</span>
+                      <time class="small text-muted-brand" datetime="2026-05-11">11.05.2026</time>
+                    </div>
+                    <h3 class="h5 card-title">Undervolting karty graficznej – cisza i niższe rachunki bez straty FPS</h3>
+                    <p class="card-text small text-muted-brand">Krok po kroku wyjaśniamy, jak obniżyć pobór prądu GPU o 40–60 W i zachować fabryczną wydajność w grach.</p>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Wpis 16 (Strona 3) -->
+              <div class="col js-blog-col" data-category="pracownia">
+                <article class="card blog-card h-100">
+                  <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="card-img-top img-fluid" alt="Stanowisko diagnostyczne w pracowni VoltPC podczas konfiguracji BIOS i profili RAM" width="800" height="500">
+                  <div class="card-body d-flex flex-column">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                      <span class="badge badge-brand">Z pracowni VoltPC</span>
+                      <time class="small text-muted-brand" datetime="2026-04-29">29.04.2026</time>
+                    </div>
+                    <h3 class="h5 card-title">Aktualizacja BIOS i profil EXPO – nasza checklista przed wysyłką PC</h3>
+                    <p class="card-text small text-muted-brand">Sprawdź 7 kluczowych ustawień UEFI, które zawsze weryfikujemy przed spakowaniem gotowego zestawu dla klienta.</p>
+                    <a href="single.html" class="btn btn-primary-brand mt-auto">Czytaj dalej</a>
                   </div>
                 </article>
               </div>
             </div>
 
-            <!-- Działająca paginacja (6 wpisów na stronę) -->
+            <!-- Działająca paginacja Bootstrapa (strony 1, 2, 3 – min. 44x44 px) -->
             <nav id="paginacja-bloga" class="mt-5" aria-label="Paginacja artykułów na blogu">
               <ul class="pagination justify-content-center">
+                <li class="page-item disabled" id="blog-page-prev">
+                  <a class="page-link js-blog-page" href="blog.html#lista-artykulow" data-page="1" aria-label="Poprzednia strona" aria-disabled="true">&laquo; Poprzednia</a>
+                </li>
                 <li class="page-item active" id="blog-page-item-1" aria-current="page">
                   <a class="page-link js-blog-page" href="blog.html#lista-artykulow" data-page="1">1</a>
                 </li>
                 <li class="page-item" id="blog-page-item-2">
                   <a class="page-link js-blog-page" href="blog.html#lista-artykulow" data-page="2">2</a>
                 </li>
+                <li class="page-item" id="blog-page-item-3">
+                  <a class="page-link js-blog-page" href="blog.html#lista-artykulow" data-page="3">3</a>
+                </li>
                 <li class="page-item" id="blog-page-next">
-                  <a class="page-link js-blog-page" href="blog.html#lista-artykulow" data-page="2">Następna strona &raquo;</a>
+                  <a class="page-link js-blog-page" href="blog.html#lista-artykulow" data-page="2" aria-label="Następna strona">Następna &raquo;</a>
                 </li>
               </ul>
             </nav>
           </div>
 
           <!-- Pasek boczny bloga -->
-          <aside class="col-12 col-lg-4" aria-label="Wyszukiwarka i kategorie bloga">
+          <aside class="col-12 col-lg-4" aria-label="Wyszukiwarka, kategorie i polecane wpisy">
             <div class="card p-4 mb-4">
               <h2 class="h5 mb-3">Szukaj w poradnikach</h2>
               <form id="formularz-szukaj-blog" action="blog.html#lista-artykulow" method="get">
@@ -342,11 +413,11 @@
               <div class="list-group list-group-flush" id="blog-kategorie">
                 <a href="blog.html#lista-artykulow" class="list-group-item list-group-item-action active js-blog-category" data-blog-category="wszystkie" aria-current="true">
                   <span>Wszystkie artykuły</span>
-                  <span class="badge badge-cta">12</span>
+                  <span class="badge badge-cta">16</span>
                 </a>
                 <a href="blog.html#lista-artykulow" class="list-group-item list-group-item-action js-blog-category" data-blog-category="zestawy">
                   <span>Polecane zestawy PC</span>
-                  <span class="badge badge-soft">3</span>
+                  <span class="badge badge-soft">4</span>
                 </a>
                 <a href="blog.html#lista-artykulow" class="list-group-item list-group-item-action js-blog-category" data-blog-category="gpu">
                   <span>Karty graficzne (GPU)</span>
@@ -354,17 +425,50 @@
                 </a>
                 <a href="blog.html#lista-artykulow" class="list-group-item list-group-item-action js-blog-category" data-blog-category="cpu-ram">
                   <span>Procesory i pamięci RAM</span>
-                  <span class="badge badge-soft">2</span>
+                  <span class="badge badge-soft">3</span>
                 </a>
                 <a href="blog.html#lista-artykulow" class="list-group-item list-group-item-action js-blog-category" data-blog-category="zasilanie">
                   <span>Zasilacze i chłodzenie</span>
-                  <span class="badge badge-soft">2</span>
+                  <span class="badge badge-soft">3</span>
                 </a>
                 <a href="blog.html#lista-artykulow" class="list-group-item list-group-item-action js-blog-category" data-blog-category="pracownia">
                   <span>Z pracowni VoltPC</span>
-                  <span class="badge badge-soft">2</span>
+                  <span class="badge badge-soft">3</span>
                 </a>
               </div>
+            </div>
+
+            <div class="card p-4 mb-4">
+              <h2 class="h5 mb-3">Polecane wpisy</h2>
+              <ul class="blog-recommended-list">
+                <li>
+                  <a href="single.html" class="blog-recommended-link">
+                    <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&amp;fit=crop&amp;w=240&amp;q=80" class="blog-recommended-thumb" alt="Miniatura poradnika: jaki komputer do 5000 zł wybrać w 2026 roku" width="84" height="60">
+                    <span class="blog-recommended-info">
+                      <span class="blog-recommended-title">Jaki komputer do 5000 zł w 2026 roku? Przegląd najlepszych konfiguracji</span>
+                      <span class="blog-recommended-meta">18.10.2026 • Polecane zestawy</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="single.html" class="blog-recommended-link">
+                    <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&amp;fit=crop&amp;w=240&amp;q=80" class="blog-recommended-thumb" alt="Miniatura porównania kart graficznych RTX oraz Radeon do monitora 1440p" width="84" height="60">
+                    <span class="blog-recommended-info">
+                      <span class="blog-recommended-title">RTX vs Radeon – co wybrać do monitora 1440p 165 Hz?</span>
+                      <span class="blog-recommended-meta">11.10.2026 • Karty graficzne</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="single.html" class="blog-recommended-link">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=240&amp;q=80" class="blog-recommended-thumb" alt="Miniatura poradnika o wyborze zasilacza ATX 3.1 do nowoczesnego PC" width="84" height="60">
+                    <span class="blog-recommended-info">
+                      <span class="blog-recommended-title">Jak dobrać zasilacz ATX 3.1 do zestawu PC?</span>
+                      <span class="blog-recommended-meta">04.10.2026 • Zasilanie i chłodzenie</span>
+                    </span>
+                  </a>
+                </li>
+              </ul>
             </div>
 
             <div class="config-summary-panel">

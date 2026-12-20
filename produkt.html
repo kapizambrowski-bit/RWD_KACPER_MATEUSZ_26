@@ -109,16 +109,22 @@
         <div class="row g-4 g-lg-5 align-items-start">
           <!-- Galeria produktu -->
           <div class="col-12 col-lg-6">
-            <img src="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" class="product-main-image img-fluid mb-3" alt="Komputer gamingowy VoltPC Apex z panelem ze szkła hartowanego i chłodzeniem wodnym AIO" width="1100" height="825">
-            <div class="row g-3">
+            <img id="produkt-zdjecie-glowne" src="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" class="product-main-image img-fluid mb-3" alt="Komputer gamingowy VoltPC Apex z panelem ze szkła hartowanego i chłodzeniem wodnym AIO" width="1100" height="825">
+            <div class="row g-3" role="group" aria-label="Miniatury galerii produktu">
               <div class="col-4">
-                <img src="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=400&amp;q=80" class="product-thumb product-thumb-active img-fluid" alt="Widok główny wnętrza komputera VoltPC Apex" width="400" height="250">
+                <button type="button" class="product-thumb-btn product-thumb-active js-product-thumb" aria-pressed="true" data-full-src="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" data-full-alt="Komputer gamingowy VoltPC Apex z panelem ze szkła hartowanego i chłodzeniem wodnym AIO">
+                  <img src="https://images.unsplash.com/photo-1658673609646-9c7ba9514b89?auto=format&amp;fit=crop&amp;w=400&amp;q=80" class="product-thumb img-fluid" alt="Widok główny wnętrza komputera VoltPC Apex" width="400" height="250">
+                </button>
               </div>
               <div class="col-4">
-                <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&amp;fit=crop&amp;w=400&amp;q=80" class="product-thumb img-fluid" alt="Zbliżenie na kartę graficzną GeForce RTX 5070 Ti zainstalowaną w zestawie" width="400" height="250">
+                <button type="button" class="product-thumb-btn js-product-thumb" aria-pressed="false" data-full-src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" data-full-alt="Zbliżenie na kartę graficzną GeForce RTX 5070 Ti 16 GB w zestawie VoltPC Apex">
+                  <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&amp;fit=crop&amp;w=400&amp;q=80" class="product-thumb img-fluid" alt="Zbliżenie na kartę graficzną GeForce RTX 5070 Ti zainstalowaną w zestawie" width="400" height="250">
+                </button>
               </div>
               <div class="col-4">
-                <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&amp;fit=crop&amp;w=400&amp;q=80" class="product-thumb img-fluid" alt="Stanowisko testowe z obudową VoltPC Apex podczas pomiarów temperatur" width="400" height="250">
+                <button type="button" class="product-thumb-btn js-product-thumb" aria-pressed="false" data-full-src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" data-full-alt="Stanowisko testowe w pracowni VoltPC z obudową komputera VoltPC Apex">
+                  <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&amp;fit=crop&amp;w=400&amp;q=80" class="product-thumb img-fluid" alt="Stanowisko testowe z obudową VoltPC Apex podczas pomiarów temperatur" width="400" height="250">
+                </button>
               </div>
             </div>
           </div>
