@@ -191,6 +191,7 @@ img {
   min-height: 44px;
   padding: 0.6rem 0.75rem;
   font-size: 1.15rem;
+  line-height: 1;
 }
 
 .site-navbar .nav-link.nav-cart-link {
@@ -199,6 +200,7 @@ img {
   font-weight: 600;
   padding-left: 0.9rem;
   padding-right: 0.9rem;
+  line-height: 1;
 }
 
 .badge-cart-count {
@@ -558,6 +560,12 @@ img {
   align-items: center;
 }
 
+.breadcrumb-item {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
 .breadcrumb-item a {
   color: var(--color-primary);
   font-weight: 600;
@@ -581,6 +589,7 @@ img {
 
 .breadcrumb-item + .breadcrumb-item::before {
   color: var(--color-muted);
+  float: none;
 }
 
 /* ==========================================================================
@@ -617,6 +626,23 @@ img {
 
 .table-brand tbody tr:hover > * {
   background-color: var(--color-surface-alt);
+}
+
+.table-orders thead th,
+.table-orders tbody td,
+.table-orders tbody th {
+  padding: 0.7rem 0.6rem;
+  font-size: 0.9rem;
+}
+
+.table-orders .badge {
+  white-space: normal;
+  line-height: 1.3;
+}
+
+.table-orders .btn {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.88rem;
 }
 
 .cart-thumb {
@@ -704,6 +730,7 @@ img {
   height: 1.25rem;
   margin-top: 0.15rem;
   border: 2px solid var(--color-primary);
+  flex-shrink: 0;
 }
 
 .form-check-input:checked {
@@ -1430,8 +1457,18 @@ img {
 .checkout-consent-check {
   display: flex;
   align-items: flex-start;
+  gap: 0.65rem;
   min-height: 44px;
   padding: 0.25rem 0;
+}
+
+.checkout-consent-check .form-check-input {
+  margin-left: 0;
+  flex-shrink: 0;
+}
+
+.checkout-consent-check .form-check-label {
+  padding-left: 0;
 }
 
 .account-stat-card {
@@ -1530,5 +1567,14 @@ img {
   .nav-tabs .nav-link,
   .checkout-submit-actions .btn {
     width: 100%;
+  }
+
+  .pagination {
+    gap: 0.25rem;
+  }
+
+  .pagination .page-link {
+    padding: 0.5rem 0.65rem;
+    font-size: 0.86rem;
   }
 }

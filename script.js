@@ -942,10 +942,10 @@
       const fragment = document.createDocumentFragment();
       savedOrders.forEach((order) => {
         const tr = makeEl('tr');
-        const thId = makeEl('th', '', String(order.id || '#VPC-2026-NEW'));
+        const thId = makeEl('th', 'text-nowrap', String(order.id || '#VPC-2026-NEW'));
         thId.scope = 'row';
         const tdStatus = makeEl('td');
-        tdStatus.appendChild(makeEl('span', 'badge badge-cta', 'Przyjęte do montażu'));
+        tdStatus.appendChild(makeEl('span', 'badge badge-cta', 'W realizacji'));
         const tdAction = makeEl('td');
         const link = makeEl('a', 'btn btn-outline-brand', 'Podgląd');
         link.href = 'produkt.html';
@@ -953,7 +953,7 @@
 
         tr.append(
           thId,
-          makeEl('td', '', String(order.date || '')),
+          makeEl('td', 'text-nowrap', String(order.date || '')),
           makeEl('td', '', String(order.summary || 'Zestaw PC VoltPC')),
           makeEl('td', 'text-nowrap fw-semibold', formatPLN(order.total || 0)),
           tdStatus,
